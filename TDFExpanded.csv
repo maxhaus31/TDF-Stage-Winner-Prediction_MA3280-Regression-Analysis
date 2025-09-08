@@ -1,0 +1,1825 @@
+ID,Date,Day,Distance,Origin,Type,Year,TypeLower,age
+1930_1,02.07.30,2,206,Paris,Plain stage,1930,plain stage,27
+1930_2,03.07.30,3,203,Caen,Plain stage,1930,plain stage,27
+1930_3,04.07.30,4,206,Dinan,Plain stage,1930,plain stage,27
+1930_4,05.07.30,5,210,Brest,Plain stage,1930,plain stage,25
+1930_5,06.07.30,6,202,Vannes,Plain stage,1930,plain stage,26
+1930_6,07.07.30,7,285,Les Sables d'Olonne,Plain stage,1930,plain stage,22
+1930_7,08.07.30,8,222,Bordeaux,Plain stage,1930,plain stage,23
+1930_8,09.07.30,9,146,Hendaye,Plain stage,1930,plain stage,27
+1930_9,10.07.30,10,231,Pau,Stage with mountain(s),1930,stage with mountain(s),27
+1930_10,12.07.30,12,322,Luchon,Stage with mountain(s),1930,stage with mountain(s),27
+1930_11,14.07.30,14,164,Perpignan,Plain stage,1930,plain stage,27
+1930_12,15.07.30,15,209,Montpellier,Plain stage,1930,plain stage,26
+1930_13,16.07.30,16,181,Marseille,Plain stage,1930,plain stage,27
+1930_14,17.07.30,17,132,Cannes,Stage with mountain(s),1930,stage with mountain(s),24
+1930_15,19.07.30,19,333,Nice,Stage with mountain(s),1930,stage with mountain(s),27
+1930_16,21.07.30,21,331,Grenoble,Stage with mountain(s),1930,stage with mountain(s),26
+1930_17,23.07.30,23,282,Evian,Stage with mountain(s),1930,stage with mountain(s),22
+1930_18,24.07.30,24,223,Belfort,Plain stage,1930,plain stage,27
+1930_19,25.07.30,25,159,Metz,Plain stage,1930,plain stage,27
+1930_20,26.07.30,26,271,Charleville,Plain stage,1930,plain stage,27
+1930_21,27.07.30,27,300,Malo-les-Bains,Plain stage,1930,plain stage,27
+1931_1,30.06.31,30,208,Paris,Plain stage,1931,plain stage,25
+1931_2,01.07.31,1,212,Caen,Plain stage,1931,plain stage,25
+1931_3,02.07.31,2,206,Dinan,Plain stage,1931,plain stage,19
+1931_4,03.07.31,3,211,Brest,Plain stage,1931,plain stage,27
+1931_5,04.07.31,4,202,Vannes,Plain stage,1931,plain stage,28
+1931_6,05.07.31,5,338,Les Sables d'Olonne,Plain stage,1931,plain stage,25
+1931_7,06.07.31,6,180,Bordeaux,Plain stage,1931,plain stage,26
+1931_8,07.07.31,7,106,Bayonne,Plain stage,1931,plain stage,28
+1931_9,08.07.31,8,231,Pau,Stage with mountain(s),1931,stage with mountain(s),27
+1931_10,10.07.31,10,322,Luchon,Stage with mountain(s),1931,stage with mountain(s),23
+1931_11,12.07.31,12,164,Perpignan,Plain stage,1931,plain stage,23
+1931_12,13.07.31,13,207,Montpellier,Plain stage,1931,plain stage,25
+1931_13,14.07.31,14,181,Marseille,Plain stage,1931,plain stage,28
+1931_14,15.07.31,15,132,Cannes,Stage with mountain(s),1931,stage with mountain(s),25
+1931_15,17.07.31,17,233,Nice,Stage with mountain(s),1931,stage with mountain(s),23
+1931_16,18.07.31,18,102,Gap,Stage with mountain(s),1931,stage with mountain(s),28
+1931_17,19.07.31,19,230,Grenoble,Stage with mountain(s),1931,stage with mountain(s),25
+1931_18,20.07.31,20,204,Aix-les-Bains,Stage with mountain(s),1931,stage with mountain(s),23
+1931_19,21.07.31,21,282,Evian,Stage with mountain(s),1931,stage with mountain(s),23
+1931_20,22.07.31,22,209,Belfort,Stage with mountain(s),1931,stage with mountain(s),27
+1931_21,23.07.31,23,192,Colmar,Plain stage,1931,plain stage,23
+1931_22,24.07.31,24,159,Metz,Plain stage,1931,plain stage,23
+1932_1,06.07.32,6,208,Paris,Plain stage,1932,plain stage,24
+1932_2,07.07.32,7,300,Caen,Plain stage,1932,plain stage,24
+1932_3,09.07.32,9,387,Nantes,Plain stage,1932,plain stage,28
+1932_4,11.07.32,11,206,Bordeaux,Plain stage,1932,plain stage,26
+1932_5,12.07.32,12,229,Pau,Stage with mountain(s),1932,stage with mountain(s),24
+1932_6,14.07.32,14,322,Luchon,Stage with mountain(s),1932,stage with mountain(s),24
+1932_7,16.07.32,16,168,Perpignan,Plain stage,1932,plain stage,24
+1932_8,17.07.32,17,206,Montpellier,Plain stage,1932,plain stage,28
+1932_9,18.07.32,18,191,Marseille,Plain stage,1932,plain stage,24
+1932_10,19.07.32,19,132,Cannes,Stage with mountain(s),1932,stage with mountain(s),24
+1932_11,21.07.32,21,233,Nice,Stage with mountain(s),1932,stage with mountain(s),28
+1932_12,22.07.32,22,102,Gap,Stage with mountain(s),1932,stage with mountain(s),21
+1932_13,23.07.32,23,230,Grenoble,Stage with mountain(s),1932,stage with mountain(s),28
+1932_14,24.07.32,24,204,Aix-les-Bains,Stage with mountain(s),1932,stage with mountain(s),24
+1932_15,25.07.32,25,291,Evian,Stage with mountain(s),1932,stage with mountain(s),28
+1932_16,26.07.32,26,145,Belfort,Plain stage,1932,plain stage,27
+1932_17,27.07.32,27,165,Strasbourg,Plain stage,1932,plain stage,24
+1932_18,28.07.32,28,159,Metz,Plain stage,1932,plain stage,24
+1932_19,29.07.32,29,271,Charleville,Plain stage,1932,plain stage,27
+1932_20,30.07.32,30,212,Malo-les-Bains,Plain stage,1932,plain stage,28
+1932_21,31.07.32,31,159,Amiens,Plain stage,1932,plain stage,28
+1933_1,27.06.33,27,262,Paris,Plain stage,1933,plain stage,26
+1933_2,28.06.33,28,192,Lille,Plain stage,1933,plain stage,30
+1933_3,29.06.33,29,166,Charleville,Plain stage,1933,plain stage,25
+1933_4,30.06.33,30,220,Metz,Stage with mountain(s),1933,stage with mountain(s),25
+1933_5,01.07.33,1,293,Belfort,Stage with mountain(s),1933,stage with mountain(s),26
+1933_6,03.07.33,3,207,Evian,Stage with mountain(s),1933,stage with mountain(s),30
+1933_7,04.07.33,4,229,Aix-les-Bains,Stage with mountain(s),1933,stage with mountain(s),30
+1933_8,05.07.33,5,102,Grenoble,Stage with mountain(s),1933,stage with mountain(s),26
+1933_9,06.07.33,6,227,Gap,Stage with mountain(s),1933,stage with mountain(s),26
+1933_10,07.07.33,7,156,Digne,Plain stage,1933,plain stage,25
+1933_11,09.07.33,9,128,Nice,Stage with mountain(s),1933,stage with mountain(s),26
+1933_12,10.07.33,10,208,Cannes,Plain stage,1933,plain stage,26
+1933_13,11.07.33,11,168,Marseille,Plain stage,1933,plain stage,29
+1933_14,12.07.33,12,166,Montpellier,Plain stage,1933,plain stage,29
+1933_15,14.07.33,14,158,Perpignan,Stage with mountain(s),1933,stage with mountain(s),25
+1933_16,15.07.33,15,165,Ax-les-Thermes,Stage with mountain(s),1933,stage with mountain(s),27
+1933_17,16.07.33,16,91,Luchon,Stage with mountain(s),1933,stage with mountain(s),25
+1933_18,17.07.33,17,185,Tarbes,Stage with mountain(s),1933,stage with mountain(s),30
+1933_19,19.07.33,19,233,Pau,Plain stage,1933,plain stage,25
+1933_20,20.07.33,20,183,Bordeaux,Plain stage,1933,plain stage,25
+1933_21,21.07.33,21,266,La Rochelle,Plain stage,1933,plain stage,25
+1933_22,22.07.33,22,169,Rennes,Plain stage,1933,plain stage,23
+1934_1,03.07.34,3,262,Paris,Plain stage,1934,plain stage,27
+1934_2,04.07.34,4,192,Lille,Plain stage,1934,plain stage,23
+1934_3,05.07.34,5,161,Charleville,Plain stage,1934,plain stage,23
+1934_4,06.07.34,6,220,Metz,Stage with mountain(s),1934,stage with mountain(s),23
+1934_5,07.07.34,7,293,Belfort,Plain stage,1934,plain stage,24
+1934_5,07.07.34,7,293,Belfort,Plain stage,1934,plain stage,27
+1934_6,09.07.34,9,207,Evian,Stage with mountain(s),1934,stage with mountain(s),27
+1934_7,10.07.34,10,229,Aix-les-Bains,Stage with mountain(s),1934,stage with mountain(s),20
+1934_8,11.07.34,11,102,Grenoble,Stage with mountain(s),1934,stage with mountain(s),24
+1934_9,12.07.34,12,227,Gap,Stage with mountain(s),1934,stage with mountain(s),20
+1934_10,13.07.34,13,156,Digne,Plain stage,1934,plain stage,24
+1934_11,15.07.34,15,126,Nice,Stage with mountain(s),1934,stage with mountain(s),20
+1934_12,16.07.34,16,195,Cannes,Plain stage,1934,plain stage,23
+1934_13,17.07.34,17,172,Marseille,Plain stage,1934,plain stage,27
+1934_14,18.07.34,18,177,Montpellier,Plain stage,1934,plain stage,23
+1934_15,20.07.34,20,158,Perpignan,Plain stage,1934,plain stage,23
+1934_16,21.07.34,21,165,Ax-les-Thermes,Stage with mountain(s),1934,stage with mountain(s),26
+1934_17,22.07.34,22,91,Luchon,Stage with mountain(s),1934,stage with mountain(s),30
+1934_18,23.07.34,23,172,Tarbes,Stage with mountain(s),1934,stage with mountain(s),20
+1934_19,25.07.34,25,215,Pau,Plain stage,1934,plain stage,31
+1934_20,26.07.34,26,183,Bordeaux,Plain stage,1934,plain stage,27
+1934_21a,27.07.34,27,81,La Rochelle,Plain stage,1934,plain stage,24
+1934_21b,27.07.34,27,90,La Roche sur Yon,Individual time trial,1934,individual time trial,24
+1934_22,28.07.34,28,275,Nantes,Plain stage,1934,plain stage,25
+1935_1,04.07.35,4,262,Paris,Plain stage,1935,plain stage,22
+1935_2,05.07.35,5,192,Lille,Plain stage,1935,plain stage,32
+1935_3,06.07.35,6,161,Charleville,Plain stage,1935,plain stage,27
+1935_4,07.07.35,7,220,Metz,Stage with mountain(s),1935,stage with mountain(s),27
+1935_5a,08.07.35,8,262,Belfort,Plain stage,1935,plain stage,28
+1935_5b,08.07.35,8,58,Geneva,Individual time trial,1935,individual time trial,28
+1935_6,10.07.35,10,207,Evian,Stage with mountain(s),1935,stage with mountain(s),21
+1935_7,11.07.35,11,229,Aix-les-Bains,Stage with mountain(s),1935,stage with mountain(s),27
+1935_8,12.07.35,12,102,Grenoble,Stage with mountain(s),1935,stage with mountain(s),27
+1935_9,13.07.35,13,227,Gap,Stage with mountain(s),1935,stage with mountain(s),21
+1935_10,14.07.35,14,156,Digne,Plain stage,1935,plain stage,27
+1935_11,16.07.35,16,126,Nice,Stage with mountain(s),1935,stage with mountain(s),22
+1935_12,17.07.35,17,195,Cannes,Plain stage,1935,plain stage,32
+1935_13a,18.07.35,18,112,Marseille,Plain stage,1935,plain stage,25
+1935_13b,18.07.35,18,56,NÓmes,Individual time trial,1935,individual time trial,25
+1935_14a,19.07.35,19,103,Montpellier,Plain stage,1935,plain stage,25
+1935_14b,19.07.35,19,63,Narbonne,Individual time trial,1935,individual time trial,25
+1935_15,20.07.35,20,325,Perpignan,Stage with mountain(s),1935,stage with mountain(s),25
+1935_16,22.07.35,22,194,Luchon,Stage with mountain(s),1935,stage with mountain(s),29
+1935_17,24.07.35,24,224,Pau,Plain stage,1935,plain stage,31
+1935_18a,25.07.35,25,158,Bordeaux,Plain stage,1935,plain stage,25
+1935_18b,25.07.35,25,33,Rochefort,Individual time trial,1935,individual time trial,25
+1935_19a,26.07.35,26,81,La Rochelle,Plain stage,1935,plain stage,25
+1935_19b,26.07.35,26,95,La Roche sur Yon,Individual time trial,1935,individual time trial,25
+1935_20a,27.07.35,27,220,Nantes,Plain stage,1935,plain stage,25
+1935_20b,27.07.35,27,55,Vire,Individual time trial,1935,individual time trial,25
+1935_21,28.07.35,28,221,Caen,Plain stage,1935,plain stage,22
+1936_1,07.07.36,7,258,Paris,Plain stage,1936,plain stage,24
+1936_2,08.07.36,8,192,Lille,Plain stage,1936,plain stage,21
+1936_3,09.07.36,9,161,Charleville,Plain stage,1936,plain stage,20
+1936_4,10.07.36,10,220,Metz,Stage with mountain(s),1936,stage with mountain(s),29
+1936_5,11.07.36,11,298,Belfort,Plain stage,1936,plain stage,26
+1936_6,13.07.36,13,212,Ävian-les-Bains,Stage with mountain(s),1936,stage with mountain(s),23
+1936_7,14.07.36,14,230,Aix-les-Bains,Stage with mountain(s),1936,stage with mountain(s),22
+1936_8,15.07.36,15,194,Grenoble,Stage with mountain(s),1936,stage with mountain(s),23
+1936_9,16.07.36,16,220,Brianğon,Stage with mountain(s),1936,stage with mountain(s),25
+1936_10,18.07.36,18,156,Digne,Plain stage,1936,plain stage,22
+1936_11,19.07.36,19,126,Nice,Stage with mountain(s),1936,stage with mountain(s),27
+1936_12,21.07.36,21,195,Cannes,Plain stage,1936,plain stage,26
+1936_13a,22.07.36,22,112,Marseille,Plain stage,1936,plain stage,26
+1936_13b,22.07.36,22,52,NÓmes,Individual time trial,1936,individual time trial,26
+1936_14a,23.07.36,23,103,Montpellier,Plain stage,1936,plain stage,26
+1936_14b,23.07.36,23,63,Narbonne,Individual time trial,1936,individual time trial,26
+1936_15,25.07.36,25,325,Perpignan,Stage with mountain(s),1936,stage with mountain(s),24
+1936_16,27.07.36,27,194,Luchon,Stage with mountain(s),1936,stage with mountain(s),26
+1936_17,29.07.36,29,229,Pau,Plain stage,1936,plain stage,26
+1936_18a,30.07.36,30,117,Bordeaux,Plain stage,1936,plain stage,23
+1936_18b,30.07.36,30,75,Saintes,Individual time trial,1936,individual time trial,23
+1936_19a,31.07.36,31,81,La Rochelle,Plain stage,1936,plain stage,21
+1936_19b,31.07.36,31,65,La Roche-sur-Yon,Individual time trial,1936,individual time trial,21
+1936_20a,01.08.36,1,204,Angers,Plain stage,1936,plain stage,26
+1936_20b,01.08.36,1,55,Vire,Individual time trial,1936,individual time trial,26
+1936_21,02.08.36,2,234,Caen,Plain stage,1936,plain stage,22
+1937_1,30.06.37,30,263,Paris,Plain stage,1937,plain stage,23
+1937_2,01.07.37,1,192,Lille,Plain stage,1937,plain stage,30
+1937_3,02.07.37,2,161,Charleville,Plain stage,1937,plain stage,23
+1937_4,03.07.37,3,220,Metz,Stage with mountain(s),1937,stage with mountain(s),24
+1937_5a,04.07.37,4,175,Belfort,Plain stage,1937,plain stage,23
+1937_5b,04.07.37,4,34,Lons-le-Saunier,Team time trial,1937,team time trial,23
+1937_6,06.07.37,6,180,Geneva,Stage with mountain(s),1937,stage with mountain(s),24
+1937_7,07.07.37,7,228,Aix-les-Bains,Stage with mountain(s),1937,stage with mountain(s),22
+1937_8,08.07.37,8,194,Grenoble,Stage with mountain(s),1937,stage with mountain(s),26
+1937_9,09.07.37,9,220,Brianğon,Stage with mountain(s),1937,stage with mountain(s),26
+1937_10,11.07.37,11,251,Digne,Stage with mountain(s),1937,stage with mountain(s),30
+1937_11a,13.07.37,13,169,Nice,Plain stage,1937,plain stage,24
+1937_11b,13.07.37,13,65,Toulon,Team time trial,1937,team time trial,24
+1937_12a,14.07.37,14,112,Marseille,Plain stage,1937,plain stage,21
+1937_12b,14.07.37,14,51,NÓmes,Plain stage,1937,plain stage,21
+1937_13a,15.07.37,15,103,Montpellier,Plain stage,1937,plain stage,29
+1937_13b,15.07.37,15,63,Narbonne,Plain stage,1937,plain stage,29
+1937_14a,17.07.37,17,99,Perpignan,Plain stage,1937,plain stage,24
+1937_14b,17.07.37,17,59,Bourg-Madame,Stage with mountain(s),1937,stage with mountain(s),24
+1937_15,19.07.37,19,194,Luchon,Stage with mountain(s),1937,stage with mountain(s),25
+1937_16,21.07.37,21,235,Pau,Plain stage,1937,plain stage,27
+1937_17a,22.07.37,22,123,Bordeaux,Plain stage,1937,plain stage,24
+1937_17b,22.07.37,22,37,Royan,Plain stage,1937,plain stage,24
+1937_18a,23.07.37,23,82,La Rochelle,Team time trial,1937,team time trial,26
+1937_18b,23.07.37,23,172,La Roche-sur-Yon,Plain stage,1937,plain stage,26
+1937_19a,24.07.37,24,114,Rennes,Plain stage,1937,plain stage,23
+1937_19b,24.07.37,24,59,Vire,Individual time trial,1937,individual time trial,23
+1937_20,25.07.37,25,234,Caen,Plain stage,1937,plain stage,25
+1938_1,05.07.38,5,215,Paris,Plain stage,1938,plain stage,28
+1938_2,06.07.38,6,237,Caen,Plain stage,1938,plain stage,24
+1938_3,07.07.38,7,238,Saint-Brieuc,Plain stage,1938,plain stage,22
+1938_4a,08.07.38,8,62,Nantes,Plain stage,1938,plain stage,25
+1938_4b,08.07.38,8,83,La Roche-sur-Yon,Plain stage,1938,plain stage,25
+1938_5,10.07.38,10,198,Royan,Plain stage,1938,plain stage,25
+1938_6a,11.07.38,11,53,Bordeaux,Plain stage,1938,plain stage,23
+1938_6b,11.07.38,11,171,Arcachon,Plain stage,1938,plain stage,23
+1938_7,12.07.38,12,115,Bayonne,Plain stage,1938,plain stage,24
+1938_8,14.07.38,14,193,Pau,Stage with mountain(s),1938,stage with mountain(s),31
+1938_9,16.07.38,16,260,Luchon,Stage with mountain(s),1938,stage with mountain(s),23
+1938_10a,17.07.38,17,63,Perpignan,Plain stage,1938,plain stage,28
+1938_10b,17.07.38,17,27,Narbonne,Individual time trial,1938,individual time trial,28
+1938_11,18.07.38,18,223,Montpellier,Plain stage,1938,plain stage,24
+1938_12,19.07.38,19,199,Marseille,Plain stage,1938,plain stage,23
+1938_13,21.07.38,21,284,Cannes,Stage with mountain(s),1938,stage with mountain(s),26
+1938_14,22.07.38,22,219,Digne,Stage with mountain(s),1938,stage with mountain(s),24
+1938_15,23.07.38,23,311,Brianğon,Stage with mountain(s),1938,stage with mountain(s),23
+1938_16,25.07.38,25,284,Aix-les-Bains,Stage with mountain(s),1938,stage with mountain(s),23
+1938_17a,26.07.38,26,89,Besanğon,Plain stage,1938,plain stage,22
+1938_17b,26.07.38,26,143,Belfort,Plain stage,1938,plain stage,22
+1938_18,27.07.38,27,186,Strasbourg,Plain stage,1938,plain stage,23
+1938_19,28.07.38,28,196,Metz,Plain stage,1938,plain stage,25
+1938_20a,30.07.38,30,48,Reims,Plain stage,1938,plain stage,25
+1938_20b,30.07.38,30,42,Laon,Individual time trial,1938,individual time trial,25
+1938_21,31.07.38,31,279,Lille,Plain stage,1938,plain stage,34
+1938_21,31.07.38,31,279,Lille,Plain stage,1938,plain stage,34
+1939_1,10.07.39,10,215,Paris,Plain stage,1939,plain stage,27
+1939_2a,11.07.39,11,64,Caen,Individual time trial,1939,individual time trial,26
+1939_2b,11.07.39,11,119,Vire,Plain stage,1939,plain stage,26
+1939_3,12.07.39,12,244,Rennes,Plain stage,1939,plain stage,30
+1939_4,13.07.39,13,174,Brest,Plain stage,1939,plain stage,30
+1939_5,14.07.39,14,207,Lorient,Plain stage,1939,plain stage,27
+1939_6a,15.07.39,15,144,Nantes,Plain stage,1939,plain stage,23
+1939_6b,15.07.39,15,107,La Rochelle,Plain stage,1939,plain stage,23
+1939_7,17.07.39,17,198,Royan,Plain stage,1939,plain stage,25
+1939_8a,18.07.39,18,210,Bordeaux,Plain stage,1939,plain stage,24
+1939_8b,18.07.39,18,69,Salies-de-B_arn,Individual time trial,1939,individual time trial,24
+1939_9,19.07.39,19,311,Pau,Stage with mountain(s),1939,stage with mountain(s),27
+1939_10a,21.07.39,21,149,Toulouse,Plain stage,1939,plain stage,27
+1939_10b,21.07.39,21,27,Narbonne,Individual time trial,1939,individual time trial,27
+1939_11,22.07.39,22,212,Montpellier,Plain stage,1939,plain stage,25
+1939_12a,23.07.39,23,157,Marseille,Plain stage,1939,plain stage,26
+1939_12b,23.07.39,23,122,Saint-RaphaÔl,Plain stage,1939,plain stage,26
+1939_13,24.07.39,24,101,Monaco,Stage with mountain(s),1939,stage with mountain(s),27
+1939_14,25.07.39,25,175,Monaco,Plain stage,1939,plain stage,30
+1939_15,26.07.39,26,219,Digne,Stage with mountain(s),1939,stage with mountain(s),29
+1939_16a,27.07.39,27,126,Brianğon,Stage with mountain(s),1939,stage with mountain(s),27
+1939_16b,27.07.39,27,64,Bonneval,Mountain time trial,1939,mountain time trial,27
+1939_17a,29.07.39,29,226,Annecy,Stage with mountain(s),1939,stage with mountain(s),26
+1939_17b,29.07.39,29,59,Dªle,Individual time trial,1939,individual time trial,26
+1939_18a,30.07.39,30,151,Dijon,Plain stage,1939,plain stage,29
+1939_18b,30.07.39,30,201,Troyes,Plain stage,1939,plain stage,29
+1947_1,25.06.47,25,236,Paris,Plain stage,1947,plain stage,27
+1947_2,26.06.47,26,182,Lille,Plain stage,1947,plain stage,33
+1947_3,27.06.47,27,314,Brussels,Plain stage,1947,plain stage,28
+1947_4,28.06.47,28,223,Luxembourg City,Plain stage,1947,plain stage,26
+1947_5,29.06.47,29,248,Strasbourg,Plain stage,1947,plain stage,27
+1947_6,01.07.47,1,249,Besanğon,Plain stage,1947,plain stage,27
+1947_7,02.07.47,2,172,Lyon,Stage with mountain(s),1947,stage with mountain(s),26
+1947_8,03.07.47,3,185,Grenoble,Stage with mountain(s),1947,stage with mountain(s),32
+1947_9,05.07.47,5,217,Brianğon,Stage with mountain(s),1947,stage with mountain(s),33
+1947_10,06.07.47,6,255,Digne,Stage with mountain(s),1947,stage with mountain(s),32
+1947_11,08.07.47,8,230,Nice,Plain stage,1947,plain stage,26
+1947_12,09.07.47,9,165,Marseille,Plain stage,1947,plain stage,26
+1947_13,10.07.47,10,172,Montpellier,Plain stage,1947,plain stage,27
+1947_14,11.07.47,11,253,Carcassonne,Stage with mountain(s),1947,stage with mountain(s),30
+1947_15,13.07.47,13,195,Luchon,Stage with mountain(s),1947,stage with mountain(s),26
+1947_16,14.07.47,14,195,Pau,Plain stage,1947,plain stage,29
+1947_17,15.07.47,15,272,Bordeaux,Plain stage,1947,plain stage,35
+1947_18,16.07.47,16,236,Les Sables-d'Olonne,Plain stage,1947,plain stage,25
+1947_19,18.07.47,18,139,Vannes,Individual time trial,1947,individual time trial,21
+1947_20,19.07.47,19,235,Saint-Brieuc,Plain stage,1947,plain stage,25
+1947_21,20.07.47,20,257,Caen,Plain stage,1947,plain stage,27
+1948_1,30.06.48,30,237,Paris,Plain stage,1948,plain stage,33
+1948_2,01.07.48,1,259,Trouville,Plain stage,1948,plain stage,25
+1948_3,02.07.48,2,251,Dinard,Plain stage,1948,plain stage,31
+1948_4,03.07.48,3,166,Nantes,Plain stage,1948,plain stage,24
+1948_5,04.07.48,4,262,La Rochelle,Plain stage,1948,plain stage,28
+1948_6,05.07.48,5,244,Bordeaux,Plain stage,1948,plain stage,23
+1948_7,07.07.48,7,219,Biarritz,Stage with mountain(s),1948,stage with mountain(s),33
+1948_8,08.07.48,8,261,Lourdes,Stage with mountain(s),1948,stage with mountain(s),33
+1948_9,10.07.48,10,246,Toulouse,Plain stage,1948,plain stage,22
+1948_10,11.07.48,11,248,Montpellier,Plain stage,1948,plain stage,22
+1948_11,12.07.48,12,245,Marseille,Plain stage,1948,plain stage,31
+1948_12,13.07.48,13,170,Sanremo,Stage with mountain(s),1948,stage with mountain(s),23
+1948_13,15.07.48,15,274,Cannes,Stage with mountain(s),1948,stage with mountain(s),33
+1948_14,16.07.48,16,263,Brianğon,Stage with mountain(s),1948,stage with mountain(s),33
+1948_15,18.07.48,18,256,Aix-les-Bains,Stage with mountain(s),1948,stage with mountain(s),34
+1948_16,19.07.48,19,243,Lausanne,Stage with mountain(s),1948,stage with mountain(s),30
+1948_17,21.07.48,21,120,Mulhouse,Individual time trial,1948,individual time trial,32
+1948_18,22.07.48,22,195,Strasbourg,Plain stage,1948,plain stage,28
+1948_19,23.07.48,23,249,Metz,Plain stage,1948,plain stage,34
+1948_20,24.07.48,24,228,Liğge,Plain stage,1948,plain stage,23
+1948_21,25.07.48,25,286,Roubaix,Plain stage,1948,plain stage,28
+1949_1,30.06.49,30,182,Paris,Plain stage,1949,plain stage,23
+1949_2,01.07.49,1,273,Reims,Plain stage,1949,plain stage,33
+1949_3,02.07.49,2,211,Brussels,Plain stage,1949,plain stage,25
+1949_4,03.07.49,3,185,Boulogne-sur-Mer,Plain stage,1949,plain stage,29
+1949_5,04.07.49,4,293,Rouen,Plain stage,1949,plain stage,29
+1949_6,05.07.49,5,305,Saint-Malo,Plain stage,1949,plain stage,29
+1949_7,07.07.49,7,92,Les Sables-d'Olonne,Individual time trial,1949,individual time trial,29
+1949_8,08.07.49,8,262,La Rochelle,Plain stage,1949,plain stage,32
+1949_9,09.07.49,9,228,Bordeaux,Plain stage,1949,plain stage,28
+1949_10,10.07.49,10,192,San Sebastiàn,Plain stage,1949,plain stage,28
+1949_11,12.07.49,12,193,Pau,Stage with mountain(s),1949,stage with mountain(s),28
+1949_12,13.07.49,13,134,Luchon,Plain stage,1949,plain stage,24
+1949_13,14.07.49,14,289,Toulouse,Plain stage,1949,plain stage,28
+1949_14,15.07.49,15,199,NÓmes,Plain stage,1949,plain stage,25
+1949_15,16.07.49,16,215,Marseille,Plain stage,1949,plain stage,29
+1949_16,18.07.49,18,275,Cannes,Stage with mountain(s),1949,stage with mountain(s),35
+1949_17,19.07.49,19,257,Brianğon,Stage with mountain(s),1949,stage with mountain(s),29
+1949_18,21.07.49,21,265,Aosta,Stage with mountain(s),1949,stage with mountain(s),26
+1949_19,22.07.49,22,283,Lausanne,Stage with mountain(s),1949,stage with mountain(s),24
+1949_20,23.07.49,23,137,Colmar,Mountain time trial,1949,mountain time trial,29
+1949_21,24.07.49,24,340,Nancy,Plain stage,1949,plain stage,24
+1950_1,13.07.50,13,307,Paris,Plain stage,1950,plain stage,26
+1950_2,14.07.50,14,241,Metz,Plain stage,1950,plain stage,33
+1950_3,15.07.50,15,232,Liğge,Plain stage,1950,plain stage,25
+1950_4,16.07.50,16,231,Lille,Plain stage,1950,plain stage,30
+1950_5,17.07.50,17,316,Rouen,Plain stage,1950,plain stage,30
+1950_6,19.07.50,19,78,Dinard,Individual time trial,1950,individual time trial,30
+1950_7,20.07.50,20,248,St. Brieuc,Plain stage,1950,plain stage,24
+1950_8,21.07.50,21,181,Angers,Plain stage,1950,plain stage,29
+1950_9,22.07.50,22,206,Niort,Plain stage,1950,plain stage,25
+1950_10,23.07.50,23,202,Bordeaux,Plain stage,1950,plain stage,24
+1950_11,25.07.50,25,230,Pau,Stage with mountain(s),1950,stage with mountain(s),36
+1950_12,26.07.50,26,233,Saint-Gaudens,Plain stage,1950,plain stage,23
+1950_13,27.07.50,27,215,Perpignan,Plain stage,1950,plain stage,21
+1950_14,28.07.50,28,222,NÓmes,Plain stage,1950,plain stage,27
+1950_15,29.07.50,29,206,Toulon,Stage with mountain(s),1950,stage with mountain(s),28
+1950_16,30.07.50,30,96,Menton,Stage with mountain(s),1950,stage with mountain(s),31
+1950_17,01.08.50,1,229,Nice,Stage with mountain(s),1950,stage with mountain(s),25
+1950_18,02.08.50,2,165,Gap,Stage with mountain(s),1950,stage with mountain(s),25
+1950_19,03.08.50,3,291,Brianğon,Stage with mountain(s),1950,stage with mountain(s),25
+1950_20,05.08.50,5,98,Saint-Ätienne,Mountain time trial,1950,mountain time trial,31
+1950_21,06.08.50,6,233,Lyon,Plain stage,1950,plain stage,33
+1950_22,07.08.50,7,314,Dijon,Plain stage,1950,plain stage,25
+1951_1,04.07.51,4,185,Metz,Plain stage,1951,plain stage,25
+1951_2,05.07.51,5,228,Reims,Plain stage,1951,plain stage,29
+1951_3,06.07.51,6,219,Ghent,Plain stage,1951,plain stage,26
+1951_4,07.07.51,7,188,Le Tr_port,Plain stage,1951,plain stage,30
+1951_5,08.07.51,8,215,Paris,Plain stage,1951,plain stage,31
+1951_6,09.07.51,9,182,Caen,Plain stage,1951,plain stage,32
+1951_7,10.07.51,10,85,La Guerche-de-Bretagne,Individual time trial,1951,individual time trial,26
+1951_8,11.07.51,11,241,Angers,Plain stage,1951,plain stage,26
+1951_9,13.07.51,13,236,Limoges,Stage with mountain(s),1951,stage with mountain(s),26
+1951_10,14.07.51,14,216,Clermont-Ferrand,Stage with mountain(s),1951,stage with mountain(s),26
+1951_11,15.07.51,15,177,Brive,Plain stage,1951,plain stage,26
+1951_12,16.07.51,16,185,Agen,Plain stage,1951,plain stage,28
+1951_13,17.07.51,17,201,Dax,Stage with mountain(s),1951,stage with mountain(s),31
+1951_14,18.07.51,18,142,Tarbes,Stage with mountain(s),1951,stage with mountain(s),26
+1951_15,19.07.51,19,213,Luchon,Stage with mountain(s),1951,stage with mountain(s),26
+1951_16,20.07.51,20,192,Carcassonne,Plain stage,1951,plain stage,26
+1951_17,22.07.51,22,224,Montpellier,Stage with mountain(s),1951,stage with mountain(s),26
+1951_18,23.07.51,23,173,Avignon,Plain stage,1951,plain stage,30
+1951_19,24.07.51,24,208,Marseille,Stage with mountain(s),1951,stage with mountain(s),23
+1951_20,25.07.51,25,165,Gap,Stage with mountain(s),1951,stage with mountain(s),31
+1951_21,26.07.51,26,201,Brianğon,Stage with mountain(s),1951,stage with mountain(s),26
+1951_22,27.07.51,27,97,Aix-les-Bains,Individual time trial,1951,individual time trial,26
+1952_1,25.06.52,25,246,Brest,Plain stage,1952,plain stage,27
+1952_2,26.06.52,26,181,Rennes,Plain stage,1952,plain stage,27
+1952_3,27.06.52,27,189,Le Mans,Plain stage,1952,plain stage,26
+1952_4,28.06.52,28,232,Rouen,Plain stage,1952,plain stage,32
+1952_5,29.06.52,29,197,Roubaix,Plain stage,1952,plain stage,30
+1952_6,30.06.52,30,228,Namur,Plain stage,1952,plain stage,31
+1952_7,01.07.52,1,60,Metz,Individual time trial,1952,individual time trial,32
+1952_8,02.07.52,2,252,Nancy,Stage with mountain(s),1952,stage with mountain(s),27
+1952_9,03.07.52,3,238,Mulhouse,Stage with mountain(s),1952,stage with mountain(s),36
+1952_10,04.07.52,4,266,Lausanne,Stage with mountain(s),1952,stage with mountain(s),32
+1952_11,06.07.52,6,182,Le Bourg-d'Oisans,Stage with mountain(s),1952,stage with mountain(s),32
+1952_12,07.07.52,7,251,Sestriere,Stage with mountain(s),1952,stage with mountain(s),22
+1952_13,08.07.52,8,214,Monaco,Plain stage,1952,plain stage,32
+1952_14,09.07.52,9,178,Aix-en-Provence,Stage with mountain(s),1952,stage with mountain(s),31
+1952_15,10.07.52,10,275,Avignon,Plain stage,1952,plain stage,22
+1952_16,11.07.52,11,200,Perpignan,Plain stage,1952,plain stage,27
+1952_17,13.07.52,13,204,Toulouse,Stage with mountain(s),1952,stage with mountain(s),27
+1952_18,14.07.52,14,149,Bagnğres-de-Bigorre,Stage with mountain(s),1952,stage with mountain(s),32
+1952_19,15.07.52,15,195,Pau,Plain stage,1952,plain stage,24
+1952_20,16.07.52,16,228,Bordeaux,Plain stage,1952,plain stage,22
+1952_21,17.07.52,17,245,Limoges,Stage with mountain(s),1952,stage with mountain(s),32
+1952_22,18.07.52,18,63,Clermont-Ferrand,Individual time trial,1952,individual time trial,31
+1953_1,03.07.53,3,195,Strasbourg,Plain stage,1953,plain stage,27
+1953_2,04.07.53,4,227,Metz,Plain stage,1953,plain stage,27
+1953_3,05.07.53,5,221,Liğge,Plain stage,1953,plain stage,23
+1953_4,06.07.53,6,188,Lille,Plain stage,1953,plain stage,30
+1953_5,07.07.53,7,200,Dieppe,Plain stage,1953,plain stage,23
+1953_6,08.07.53,8,206,Caen,Plain stage,1953,plain stage,21
+1953_7,09.07.53,9,181,Le Mans,Plain stage,1953,plain stage,26
+1953_8,10.07.53,10,345,Nantes,Plain stage,1953,plain stage,23
+1953_9,12.07.53,12,197,Bordeaux,Plain stage,1953,plain stage,32
+1953_10,13.07.53,13,103,Pau,Stage with mountain(s),1953,stage with mountain(s),27
+1953_11,14.07.53,14,115,Cauterets,Stage with mountain(s),1953,stage with mountain(s),32
+1953_12,15.07.53,15,228,Luchon,Plain stage,1953,plain stage,24
+1953_13,16.07.53,16,189,Albi,Stage with mountain(s),1953,stage with mountain(s),27
+1953_14,17.07.53,17,214,B_ziers,Stage with mountain(s),1953,stage with mountain(s),23
+1953_15,18.07.53,18,173,NÓmes,Plain stage,1953,plain stage,33
+1953_16,19.07.53,19,236,Marseille,Stage with mountain(s),1953,stage with mountain(s),30
+1953_17,21.07.53,21,261,Monaco,Stage with mountain(s),1953,stage with mountain(s),23
+1953_18,22.07.53,22,165,Gap,Stage with mountain(s),1953,stage with mountain(s),28
+1953_19,23.07.53,23,227,Brianğon,Stage with mountain(s),1953,stage with mountain(s),28
+1953_20,24.07.53,24,70,Lyon,Individual time trial,1953,individual time trial,28
+1953_21,25.07.53,25,210,St. Etienne,Plain stage,1953,plain stage,23
+1953_22,26.07.53,26,328,Montluğon,Plain stage,1953,plain stage,32
+1954_1,08.07.54,8,216,Amsterdam,Plain stage,1954,plain stage,24
+1954_2,09.07.54,9,255,Beveren,Plain stage,1954,plain stage,29
+1954_3,10.07.54,10,219,Lille,Plain stage,1954,plain stage,28
+1954_4a,11.07.54,11,10,Rouen,Team time trial,1954,team time trial,29
+1954_4b,11.07.54,11,131,Rouen,Plain stage,1954,plain stage,29
+1954_5,12.07.54,12,224,Caen,Plain stage,1954,plain stage,34
+1954_6,13.07.54,13,179,Saint-Brieuc,Plain stage,1954,plain stage,29
+1954_7,14.07.54,14,211,Brest,Plain stage,1954,plain stage,24
+1954_8,15.07.54,15,190,Vannes,Plain stage,1954,plain stage,23
+1954_9,16.07.54,16,343,Angers,Plain stage,1954,plain stage,31
+1954_10,18.07.54,18,202,Bordeaux,Plain stage,1954,plain stage,26
+1954_11,19.07.54,19,241,Bayonne,Stage with mountain(s),1954,stage with mountain(s),34
+1954_12,20.07.54,20,161,Pau,Stage with mountain(s),1954,stage with mountain(s),26
+1954_13,21.07.54,21,203,Luchon,Plain stage,1954,plain stage,23
+1954_14,22.07.54,22,225,Toulouse,Stage with mountain(s),1954,stage with mountain(s),34
+1954_15,23.07.54,23,197,Millau,Stage with mountain(s),1954,stage with mountain(s),29
+1954_16,24.07.54,24,194,Le Puy,Stage with mountain(s),1954,stage with mountain(s),23
+1954_17,26.07.54,26,182,Lyon,Stage with mountain(s),1954,stage with mountain(s),31
+1954_18,27.07.54,27,216,Grenoble,Stage with mountain(s),1954,stage with mountain(s),29
+1954_19,28.07.54,28,221,Brianğon,Stage with mountain(s),1954,stage with mountain(s),26
+1954_20,29.07.54,29,243,Aix les Bains,Stage with mountain(s),1954,stage with mountain(s),34
+1954_21a,30.07.54,30,134,Besanğon,Plain stage,1954,plain stage,23
+1954_21b,30.07.54,30,72,Epinal,Individual time trial,1954,individual time trial,23
+1954_22,31.07.54,31,216,Nancy,Plain stage,1954,plain stage,23
+1955_1a,07.07.55,7,102,Le Havre,Plain stage,1955,plain stage,27
+1955_1b,07.07.55,7,12,Dieppe,Team time trial,1955,team time trial,27
+1955_2,08.07.55,8,204,Dieppe,Plain stage,1955,plain stage,30
+1955_3,09.07.55,9,210,Roubaix,Plain stage,1955,plain stage,30
+1955_4,10.07.55,10,225,Namur,Plain stage,1955,plain stage,29
+1955_5,11.07.55,11,229,Metz,Plain stage,1955,plain stage,24
+1955_6,12.07.55,12,195,Colmar,Plain stage,1955,plain stage,26
+1955_7,13.07.55,13,267,ZÙrich,Plain stage,1955,plain stage,24
+1955_8,14.07.55,14,253,Thonon-les-Bains,Stage with mountain(s),1955,stage with mountain(s),22
+1955_9,15.07.55,15,275,Brianğon,Stage with mountain(s),1955,stage with mountain(s),30
+1955_10,16.07.55,16,240,Monaco,Plain stage,1955,plain stage,32
+1955_11,18.07.55,18,198,Marseille,Stage with mountain(s),1955,stage with mountain(s),30
+1955_12,19.07.55,19,240,Avignon,Stage with mountain(s),1955,stage with mountain(s),23
+1955_13,20.07.55,20,205,Millau,Plain stage,1955,plain stage,22
+1955_14,21.07.55,21,156,Albi,Stage with mountain(s),1955,stage with mountain(s),34
+1955_15,22.07.55,22,151,Narbonne,Plain stage,1955,plain stage,34
+1955_16,24.07.55,24,123,Ax-les-Thermes,Plain stage,1955,plain stage,30
+1955_17,25.07.55,25,250,Toulouse,Stage with mountain(s),1955,stage with mountain(s),22
+1955_18,26.07.55,26,205,Saint-Gaudens,Stage with mountain(s),1955,stage with mountain(s),25
+1955_19,27.07.55,27,195,Pau,Plain stage,1955,plain stage,25
+1955_20,28.07.55,28,243,Bordeaux,Plain stage,1955,plain stage,24
+1955_21,29.07.55,29,69,Chätellerault,Individual time trial,1955,individual time trial,25
+1955_22,30.07.55,30,229,Tours,Plain stage,1955,plain stage,27
+1956_1,05.07.56,5,223,Reims,Plain stage,1956,plain stage,27
+1956_2,06.07.56,6,217,Liğge,Plain stage,1956,plain stage,25
+1956_3,07.07.56,7,225,Lille,Plain stage,1956,plain stage,29
+1956_4a,08.07.56,8,15,Circuit de Rouen-Les-Essarts,Individual time trial,1956,individual time trial,23
+1956_4b,08.07.56,8,125,Rouen,Plain stage,1956,plain stage,23
+1956_5,09.07.56,9,189,Caen,Plain stage,1956,plain stage,31
+1956_6,10.07.56,10,192,Saint-Malo,Plain stage,1956,plain stage,25
+1956_7,11.07.56,11,244,Lorient,Plain stage,1956,plain stage,24
+1956_8,12.07.56,12,180,Angers,Plain stage,1956,plain stage,28
+1956_9,13.07.56,13,219,La Rochelle,Plain stage,1956,plain stage,25
+1956_10,15.07.56,15,201,Bordeaux,Plain stage,1956,plain stage,25
+1956_11,16.07.56,16,255,Bayonne,Stage with mountain(s),1956,stage with mountain(s),24
+1956_12,17.07.56,17,130,Pau,Stage with mountain(s),1956,stage with mountain(s),24
+1956_13,18.07.56,18,176,Luchon,Stage with mountain(s),1956,stage with mountain(s),24
+1956_14,19.07.56,19,231,Toulouse,Plain stage,1956,plain stage,25
+1956_15,20.07.56,20,204,Montpellier,Plain stage,1956,plain stage,25
+1956_16,22.07.56,22,203,Aix-en-Provence,Stage with mountain(s),1956,stage with mountain(s),25
+1956_17,23.07.56,23,234,Gap,Stage with mountain(s),1956,stage with mountain(s),24
+1956_18,24.07.56,24,250,Turin,Stage with mountain(s),1956,stage with mountain(s),23
+1956_19,25.07.56,25,173,Grenoble,Stage with mountain(s),1956,stage with mountain(s),36
+1956_20,26.07.56,26,73,Saint-Ätienne,Individual time trial,1956,individual time trial,28
+1956_21,27.07.56,27,237,Lyon,Stage with mountain(s),1956,stage with mountain(s),26
+1956_22,28.07.56,28,331,Montluğon,Plain stage,1956,plain stage,26
+1957_1,27.06.57,27,204,Nantes,Plain stage,1957,plain stage,28
+1957_2,28.06.57,28,226,Granville,Plain stage,1957,plain stage,26
+1957_3a,29.06.57,29,15,"Circuit de la Prairie, Caen",Team time trial,1957,team time trial,26
+1957_3b,29.06.57,29,134,Caen,Plain stage,1957,plain stage,26
+1957_4,30.06.57,30,232,Rouen,Plain stage,1957,plain stage,25
+1957_5,01.07.57,1,170,Roubaix,Plain stage,1957,plain stage,29
+1957_6,02.07.57,2,248,Charleroi,Plain stage,1957,plain stage,25
+1957_7,03.07.57,3,223,Metz,Stage with mountain(s),1957,stage with mountain(s),26
+1957_8,04.07.57,4,192,Colmar,Plain stage,1957,plain stage,26
+1957_9,05.07.57,5,188,Besanğon,Plain stage,1957,plain stage,23
+1957_10,07.07.57,7,247,Thonon-les-Bains,Stage with mountain(s),1957,stage with mountain(s),27
+1957_11,08.07.57,8,286,Brianğon,Stage with mountain(s),1957,stage with mountain(s),26
+1957_12,09.07.57,9,239,Cannes,Stage with mountain(s),1957,stage with mountain(s),25
+1957_13,10.07.57,10,160,Marseille,Plain stage,1957,plain stage,25
+1957_14,11.07.57,11,246,Alğs,Plain stage,1957,plain stage,26
+1957_15a,12.07.57,12,197,Perpignan,Plain stage,1957,plain stage,26
+1957_15b,12.07.57,12,10,Montju¥c circuit,Individual time trial,1957,individual time trial,26
+1957_16,14.07.57,14,220,Barcelona ,Stage with mountain(s),1957,stage with mountain(s),26
+1957_17,15.07.57,15,236,Ax-les-Thermes,Stage with mountain(s),1957,stage with mountain(s),25
+1957_18,16.07.57,16,207,Saint-Gaudens,Stage with mountain(s),1957,stage with mountain(s),27
+1957_19,17.07.57,17,194,Pau,Plain stage,1957,plain stage,26
+1957_20,18.07.57,18,66,Bordeaux,Individual time trial,1957,individual time trial,23
+1957_21,19.07.57,19,317,Libourne,Plain stage,1957,plain stage,28
+1957_22,20.07.57,20,227,Tours,Plain stage,1957,plain stage,28
+1958_1,26.06.58,26,184,Brussels,Plain stage,1958,plain stage,29
+1958_2,27.06.58,27,198,Ghent,Plain stage,1958,plain stage,35
+1958_3,28.06.58,28,177,Dunkirk,Plain stage,1958,plain stage,30
+1958_4,29.06.58,29,205,Le Tr_port,Plain stage,1958,plain stage,25
+1958_5,30.06.58,30,232,Versailles,Plain stage,1958,plain stage,29
+1958_6,01.07.58,1,223,Caen,Plain stage,1958,plain stage,26
+1958_7,02.07.58,2,170,Saint-Brieuc,Plain stage,1958,plain stage,27
+1958_8,03.07.58,3,46,Chäteaulin,Individual time trial,1958,individual time trial,25
+1958_9,04.07.58,4,206,Quimper,Plain stage,1958,plain stage,29
+1958_10,05.07.58,5,255,Saint-Nazaire,Plain stage,1958,plain stage,27
+1958_11,06.07.58,6,137,Royan,Plain stage,1958,plain stage,31
+1958_12,07.07.58,7,161,Bordeaux,Plain stage,1958,plain stage,26
+1958_13,08.07.58,8,230,Dax,Stage with mountain(s),1958,stage with mountain(s),29
+1958_14,09.07.58,9,129,Pau,Stage with mountain(s),1958,stage with mountain(s),30
+1958_15,10.07.58,10,176,Luchon,Stage with mountain(s),1958,stage with mountain(s),29
+1958_16,11.07.58,11,187,Toulouse,Plain stage,1958,plain stage,27
+1958_17,12.07.58,12,189,B_ziers,Plain stage,1958,plain stage,29
+1958_18,13.07.58,13,21,B_doin,Mountain time trial,1958,mountain time trial,25
+1958_19,14.07.58,14,178,Carpentras,Stage with mountain(s),1958,stage with mountain(s),28
+1958_20,15.07.58,15,165,Gap,Stage with mountain(s),1958,stage with mountain(s),30
+1958_21,16.07.58,16,219,Brianğon,Stage with mountain(s),1958,stage with mountain(s),25
+1958_22,17.07.58,17,237,Aix-les-Bains,Stage with mountain(s),1958,stage with mountain(s),29
+1959_1,25.06.59,25,238,Mulhouse,Plain stage,1959,plain stage,30
+1959_2,26.06.59,26,234,Metz,Plain stage,1959,plain stage,26
+1959_3,27.06.59,27,217,Namur,Plain stage,1959,plain stage,25
+1959_4,28.06.59,28,230,Roubaix,Plain stage,1959,plain stage,27
+1959_5,29.06.59,29,286,Rouen,Plain stage,1959,plain stage,26
+1959_6,30.06.59,30,45,Blain,Individual time trial,1959,individual time trial,23
+1959_7,01.07.59,1,190,Nantes,Plain stage,1959,plain stage,28
+1959_8,02.07.59,2,201,La Rochelle,Plain stage,1959,plain stage,23
+1959_9,03.07.59,3,207,Bordeaux,Plain stage,1959,plain stage,29
+1959_10,05.07.59,5,235,Bayonne,Stage with mountain(s),1959,stage with mountain(s),27
+1959_11,06.07.59,6,119,Bagnğres-de-Bigorre,Stage with mountain(s),1959,stage with mountain(s),30
+1959_12,07.07.59,7,184,Saint-Gaudens,Plain stage,1959,plain stage,27
+1959_13,08.07.59,8,219,Albi,Stage with mountain(s),1959,stage with mountain(s),26
+1959_14,09.07.59,9,231,Aurillac,Stage with mountain(s),1959,stage with mountain(s),29
+1959_15,10.07.59,10,12,Puy de Dªme,Mountain time trial,1959,mountain time trial,31
+1959_16,11.07.59,11,210,Clermont-Ferrand,Plain stage,1959,plain stage,27
+1959_17,13.07.59,13,197,Saint-Ätienne,Stage with mountain(s),1959,stage with mountain(s),26
+1959_18,14.07.59,14,243,Grenoble,Stage with mountain(s),1959,stage with mountain(s),26
+1959_19,15.07.59,15,251,Saint-Vincent,Stage with mountain(s),1959,stage with mountain(s),27
+1959_20,16.07.59,16,202,Annecy,Plain stage,1959,plain stage,28
+1959_21,17.07.59,17,69,Seurre,Individual time trial,1959,individual time trial,23
+1959_22,18.07.59,18,331,Dijon,Plain stage,1959,plain stage,25
+1960_1a,26.06.60,26,108,Lille,Plain stage,1960,plain stage,24
+1960_1b,26.06.60,26,28,Brussels,Individual time trial,1960,individual time trial,24
+1960_2,27.06.60,27,206,Brussels,Plain stage,1960,plain stage,29
+1960_3,28.06.60,28,209,Dunkirk,Plain stage,1960,plain stage,28
+1960_4,29.06.60,29,211,Dieppe,Plain stage,1960,plain stage,27
+1960_5,30.06.60,30,189,Caen,Plain stage,1960,plain stage,31
+1960_6,01.07.60,1,191,Saint-Malo,Plain stage,1960,plain stage,24
+1960_7,02.07.60,2,244,Lorient,Plain stage,1960,plain stage,24
+1960_8,03.07.60,3,240,Angers,Plain stage,1960,plain stage,28
+1960_9,04.07.60,4,225,Limoges,Plain stage,1960,plain stage,28
+1960_10,05.07.60,5,228,Mont-de-Marsan,Stage with mountain(s),1960,stage with mountain(s),24
+1960_11,06.07.60,6,161,Pau,Stage with mountain(s),1960,stage with mountain(s),24
+1960_12,07.07.60,7,176,Luchon,Stage with mountain(s),1960,stage with mountain(s),27
+1960_13,08.07.60,8,224,Toulouse,Plain stage,1960,plain stage,25
+1960_14,10.07.60,10,217,Millau,Stage with mountain(s),1960,stage with mountain(s),28
+1960_15,11.07.60,11,187,Avignon,Stage with mountain(s),1960,stage with mountain(s),26
+1960_16,12.07.60,12,172,Gap,Stage with mountain(s),1960,stage with mountain(s),24
+1960_17,13.07.60,13,229,Brianğon,Stage with mountain(s),1960,stage with mountain(s),27
+1960_18,14.07.60,14,215,Aix-les-Bains,Stage with mountain(s),1960,stage with mountain(s),26
+1960_19,15.07.60,15,83,Pontarlier,Individual time trial,1960,individual time trial,28
+1960_20,16.07.60,16,229,Besanğon,Plain stage,1960,plain stage,25
+1960_21,17.07.60,17,200,Troyes,Plain stage,1960,plain stage,27
+1961_1a,25.06.61,25,136,Rouen,Plain stage,1961,plain stage,32
+1961_1b,25.06.61,25,28,Versailles,Individual time trial,1961,individual time trial,32
+1961_2,26.06.61,26,230,Pontoise,Plain stage,1961,plain stage,32
+1961_3,27.06.61,27,198,Roubaix,Plain stage,1961,plain stage,23
+1961_4,28.06.61,28,238,Charleroi,Plain stage,1961,plain stage,24
+1961_5,29.06.61,29,221,Metz,Stage with mountain(s),1961,stage with mountain(s),32
+1961_6,30.06.61,30,180,Strasbourg,Stage with mountain(s),1961,stage with mountain(s),27
+1961_7,01.07.61,1,214,Belfort,Plain stage,1961,plain stage,29
+1961_8,02.07.61,2,240,Chalon-sur-Saªne,Stage with mountain(s),1961,stage with mountain(s),30
+1961_9,03.07.61,3,230,Saint-Ätienne,Stage with mountain(s),1961,stage with mountain(s),28
+1961_10,04.07.61,4,250,Grenoble,Stage with mountain(s),1961,stage with mountain(s),24
+1961_11,05.07.61,5,225,Turin,Stage with mountain(s),1961,stage with mountain(s),24
+1961_12,06.07.61,6,199,Antibes,Stage with mountain(s),1961,stage with mountain(s),27
+1961_13,07.07.61,7,178,Aix-en-Provence,Plain stage,1961,plain stage,32
+1961_14,09.07.61,9,174,Montpellier,Plain stage,1961,plain stage,26
+1961_15,10.07.61,10,206,Perpignan,Plain stage,1961,plain stage,24
+1961_16,11.07.61,11,208,Toulouse,Stage with mountain(s),1961,stage with mountain(s),24
+1961_17,12.07.61,12,197,Luchon,Stage with mountain(s),1961,stage with mountain(s),26
+1961_18,13.07.61,13,207,Pau,Plain stage,1961,plain stage,29
+1961_19,14.07.61,14,74,Bergerac,Individual time trial,1961,individual time trial,27
+1961_20,15.07.61,15,310,P_rigueux,Plain stage,1961,plain stage,32
+1961_21,16.07.61,16,252,Tours,Plain stage,1961,plain stage,27
+1962_1,24.06.62,24,253,Nancy,Plain stage,1962,plain stage,25
+1962_2a,25.06.62,25,147,Spa,Plain stage,1962,plain stage,33
+1962_2b,25.06.62,25,23,Herentals,Team time trial,1962,team time trial,33
+1962_3,26.06.62,26,210,Brussels,Plain stage,1962,plain stage,25
+1962_4,27.06.62,27,196,Amiens,Plain stage,1962,plain stage,22
+1962_5,28.06.62,28,215,Pont l'Evğque,Plain stage,1962,plain stage,24
+1962_6,29.06.62,29,236,Dinard,Plain stage,1962,plain stage,28
+1962_7,30.06.62,30,201,Quimper,Plain stage,1962,plain stage,23
+1962_8a,01.07.62,1,155,Saint-Nazaire,Plain stage,1962,plain stage,24
+1962_8b,01.07.62,1,43,Luğon,Individual time trial,1962,individual time trial,24
+1962_9,02.07.62,2,214,La Rochelle,Plain stage,1962,plain stage,24
+1962_10,03.07.62,3,184,Bordeaux,Plain stage,1962,plain stage,27
+1962_11,04.07.62,4,156,Bayonne,Plain stage,1962,plain stage,27
+1962_12,05.07.62,5,208,Pau,Stage with mountain(s),1962,stage with mountain(s),28
+1962_13,06.07.62,6,18,Luchon,Mountain time trial,1962,mountain time trial,33
+1962_14,07.07.62,7,215,Luchon,Stage with mountain(s),1962,stage with mountain(s),30
+1962_15,08.07.62,8,196,Carcassonne,Plain stage,1962,plain stage,27
+1962_16,09.07.62,9,185,Montpellier,Plain stage,1962,plain stage,24
+1962_17,10.07.62,10,201,Aix-en-Provence,Plain stage,1962,plain stage,25
+1962_18,11.07.62,11,242,Antibes,Stage with mountain(s),1962,stage with mountain(s),24
+1962_19,12.07.62,12,204,Brianğon,Stage with mountain(s),1962,stage with mountain(s),26
+1962_20,13.07.62,13,68,Bourgoin,Individual time trial,1962,individual time trial,28
+1962_21,14.07.62,14,232,Lyon,Plain stage,1962,plain stage,30
+1962_22,15.07.62,15,271,Nevers,Plain stage,1962,plain stage,33
+1963_1,23.06.63,23,152,Paris,Plain stage,1963,plain stage,28
+1963_2a,24.06.63,24,186,Reims,Plain stage,1963,plain stage,29
+1963_2b,24.06.63,24,22,Jambes,Team time trial,1963,team time trial,29
+1963_3,25.06.63,25,223,Jambes,Plain stage,1963,plain stage,29
+1963_4,26.06.63,26,236,Roubaix,Plain stage,1963,plain stage,22
+1963_5,27.06.63,27,285,Rouen,Plain stage,1963,plain stage,25
+1963_6a,28.06.63,28,118,Rennes,Plain stage,1963,plain stage,22
+1963_6b,28.06.63,28,25,Angers,Individual time trial,1963,individual time trial,22
+1963_7,29.06.63,29,236,Angers,Plain stage,1963,plain stage,23
+1963_8,30.06.63,30,232,Limoges,Plain stage,1963,plain stage,29
+1963_9,01.07.63,1,202,Bordeaux,Plain stage,1963,plain stage,41
+1963_10,02.07.63,2,148,Pau,Stage with mountain(s),1963,stage with mountain(s),29
+1963_11,03.07.63,3,131,Bagnğres-de-Bigorre,Stage with mountain(s),1963,stage with mountain(s),26
+1963_12,04.07.63,4,173,Luchon,Stage with mountain(s),1963,stage with mountain(s),34
+1963_13,05.07.63,5,234,Toulouse,Plain stage,1963,plain stage,29
+1963_14,07.07.63,7,237,Aurillac,Plain stage,1963,plain stage,26
+1963_15,08.07.63,8,174,Saint-Ätienne,Stage with mountain(s),1963,stage with mountain(s),34
+1963_16,09.07.63,9,202,Grenoble,Stage with mountain(s),1963,stage with mountain(s),29
+1963_17,10.07.63,10,228,Val d'Isğre,Stage with mountain(s),1963,stage with mountain(s),29
+1963_18,11.07.63,11,225,Chamonix,Stage with mountain(s),1963,stage with mountain(s),23
+1963_19,12.07.63,12,54,Arbois,Individual time trial,1963,individual time trial,29
+1963_20,13.07.63,13,234,Besanğon,Plain stage,1963,plain stage,23
+1963_21,14.07.63,14,185,Troyes,Plain stage,1963,plain stage,29
+1964_1,22.06.64,22,215,Rennes,Plain stage,1964,plain stage,22
+1964_2,23.06.64,23,208,Lisieux,Plain stage,1964,plain stage,35
+1964_3a,24.06.64,24,197,Amiens,Plain stage,1964,plain stage,22
+1964_3b,24.06.64,24,21,Forest,Team time trial,1964,team time trial,22
+1964_4,25.06.64,25,292,Forest,Plain stage,1964,plain stage,27
+1964_5,26.06.64,26,161,Lun_ville,Plain stage,1964,plain stage,24
+1964_6,27.06.64,27,200,Freiburg,Plain stage,1964,plain stage,28
+1964_7,28.06.64,28,195,Besanğon,Plain stage,1964,plain stage,24
+1964_8,29.06.64,29,249,Thonon-les-Bains,Stage with mountain(s),1964,stage with mountain(s),35
+1964_9,30.06.64,30,239,Brianğon,Stage with mountain(s),1964,stage with mountain(s),30
+1964_10a,01.07.64,1,187,Monaco,Plain stage,1964,plain stage,24
+1964_10b,01.07.64,1,21,Hyğres,Individual time trial,1964,individual time trial,24
+1964_11,02.07.64,2,250,Toulon,Plain stage,1964,plain stage,22
+1964_12,03.07.64,3,174,Montpellier,Plain stage,1964,plain stage,26
+1964_13,04.07.64,4,170,Perpignan,Stage with mountain(s),1964,stage with mountain(s),29
+1964_14,06.07.64,6,186,Andorra,Stage with mountain(s),1964,stage with mountain(s),22
+1964_15,07.07.64,7,203,Toulouse,Stage with mountain(s),1964,stage with mountain(s),28
+1964_16,08.07.64,8,197,Luchon,Stage with mountain(s),1964,stage with mountain(s),35
+1964_17,09.07.64,9,43,Peyrehorade,Individual time trial,1964,individual time trial,30
+1964_18,10.07.64,10,187,Bayonne,Plain stage,1964,plain stage,35
+1964_19,11.07.64,11,215,Bordeaux,Plain stage,1964,plain stage,22
+1964_20,12.07.64,12,217,Brive,Stage with mountain(s),1964,stage with mountain(s),29
+1964_21,13.07.64,13,311,Clermont-Ferrand,Plain stage,1964,plain stage,32
+1964_22a,14.07.64,14,119,Orl_ans,Plain stage,1964,plain stage,23
+1964_22b,14.07.64,14,27,Versailles,Individual time trial,1964,individual time trial,23
+1965_1a,22.06.65,22,149,Cologne,Plain stage,1965,plain stage,31
+1965_1b,22.06.65,22,22,Liğge,Team time trial,1965,team time trial,31
+1965_2,23.06.65,23,200,Liğge,Plain stage,1965,plain stage,23
+1965_3,24.06.65,24,240,Roubaix,Plain stage,1965,plain stage,22
+1965_4,25.06.65,25,227,Caen,Plain stage,1965,plain stage,34
+1965_5a,26.06.65,26,147,Saint-Brieuc,Plain stage,1965,plain stage,27
+1965_5b,26.06.65,26,27,Chäteaulin,Individual time trial,1965,individual time trial,27
+1965_6,27.06.65,27,210,Quimper,Plain stage,1965,plain stage,23
+1965_7,28.06.65,28,219,La Baule,Plain stage,1965,plain stage,23
+1965_8,29.06.65,29,198,La Rochelle,Plain stage,1965,plain stage,27
+1965_9,30.06.65,30,226,Dax,Stage with mountain(s),1965,stage with mountain(s),30
+1965_10,01.07.65,1,222,Bagnğres-de-Bigorre,Stage with mountain(s),1965,stage with mountain(s),23
+1965_11,02.07.65,2,240,Ax-les-Thermes,Stage with mountain(s),1965,stage with mountain(s),28
+1965_12,04.07.65,4,219,Barcelona,Plain stage,1965,plain stage,25
+1965_13,05.07.65,5,164,Perpignan,Plain stage,1965,plain stage,24
+1965_14,06.07.65,6,173,Montpellier,Stage with mountain(s),1965,stage with mountain(s),29
+1965_15,07.07.65,7,168,Carpentras,Stage with mountain(s),1965,stage with mountain(s),25
+1965_16,08.07.65,8,177,Gap,Stage with mountain(s),1965,stage with mountain(s),25
+1965_17,09.07.65,9,194,Brianğon,Stage with mountain(s),1965,stage with mountain(s),30
+1965_18,10.07.65,10,27,Aix-les-Bains,Mountain time trial,1965,mountain time trial,22
+1965_19,11.07.65,11,165,Aix-les-Bains,Stage with mountain(s),1965,stage with mountain(s),31
+1965_20,12.07.65,12,198,Lyon,Plain stage,1965,plain stage,24
+1965_21,13.07.65,13,226,Auxerre,Plain stage,1965,plain stage,23
+1965_22,14.07.65,14,38,Versailles,Individual time trial,1965,individual time trial,22
+1966_1,21.06.66,21,209,Nancy,Plain stage,1966,plain stage,29
+1966_2,22.06.66,22,198,Charleville,Plain stage,1966,plain stage,24
+1966_3a,23.06.66,23,21,Tournai,Team time trial,1966,team time trial,29
+1966_3b,23.06.66,23,131,Tournai,Plain stage,1966,plain stage,29
+1966_4,24.06.66,24,205,Dunkirk,Plain stage,1966,plain stage,22
+1966_5,25.06.66,25,178,Dieppe,Plain stage,1966,plain stage,25
+1966_6,26.06.66,26,217,Caen,Plain stage,1966,plain stage,24
+1966_7,27.06.66,27,252,Angers,Plain stage,1966,plain stage,24
+1966_8,28.06.66,28,138,Royan,Plain stage,1966,plain stage,22
+1966_9,29.06.66,29,201,Bordeaux,Plain stage,1966,plain stage,24
+1966_10,30.06.66,30,234,Bayonne,Stage with mountain(s),1966,stage with mountain(s),27
+1966_11,01.07.66,1,188,Pau,Stage with mountain(s),1966,stage with mountain(s),25
+1966_12,03.07.66,3,219,Luchon,Stage with mountain(s),1966,stage with mountain(s),29
+1966_13,04.07.66,4,191,Revel,Plain stage,1966,plain stage,24
+1966_14a,05.07.66,5,144,Montpellier,Plain stage,1966,plain stage,29
+1966_14b,05.07.66,5,20,Vals-les-Bains,Individual time trial,1966,individual time trial,29
+1966_15,06.07.66,6,203,Privas,Stage with mountain(s),1966,stage with mountain(s),32
+1966_16,07.07.66,7,148,Le Bourg-d'Oisans,Stage with mountain(s),1966,stage with mountain(s),31
+1966_17,08.07.66,8,160,Brianğon,Stage with mountain(s),1966,stage with mountain(s),25
+1966_18,10.07.66,10,188,Ivrea,Stage with mountain(s),1966,stage with mountain(s),25
+1966_19,11.07.66,11,265,Chamonix,Stage with mountain(s),1966,stage with mountain(s),27
+1966_20,12.07.66,12,223,Saint-Ätienne,Plain stage,1966,plain stage,30
+1966_21,13.07.66,13,232,Montluğon,Plain stage,1966,plain stage,31
+1966_22a,14.07.66,14,111,Orl_ans,Plain stage,1966,plain stage,24
+1966_22b,14.07.66,14,51,Rambouillet,Individual time trial,1966,individual time trial,24
+1967_2,01.07.67,1,180,Saint-Malo,Plain stage,1967,plain stage,23
+1967_3,02.07.67,2,248,Caen,Plain stage,1967,plain stage,22
+1967_4,03.07.67,3,191,Amiens,Plain stage,1967,plain stage,25
+1967_5a,04.07.67,4,172,Roubaix,Plain stage,1967,plain stage,26
+1967_5b,04.07.67,4,17,Jambes,Team time trial,1967,team time trial,26
+1967_6,05.07.67,5,238,Jambes,Plain stage,1967,plain stage,23
+1967_7,06.07.67,6,206,Metz,Stage with mountain(s),1967,stage with mountain(s),26
+1967_8,07.07.67,7,215,Strasbourg,Stage with mountain(s),1967,stage with mountain(s),26
+1967_9,09.07.67,9,238,Belfort,Stage with mountain(s),1967,stage with mountain(s),25
+1967_10,10.07.67,10,243,Divonne-les-Bains,Stage with mountain(s),1967,stage with mountain(s),24
+1967_11,11.07.67,11,197,Brianğon,Stage with mountain(s),1967,stage with mountain(s),21
+1967_12,12.07.67,12,208,Digne,Plain stage,1967,plain stage,27
+1967_13,13.07.67,13,212,Marseille,Stage with mountain(s),1967,stage with mountain(s),27
+1967_14,14.07.67,14,202,Carpentras,Plain stage,1967,plain stage,27
+1967_15,16.07.67,16,230,Sğte,Plain stage,1967,plain stage,28
+1967_16,17.07.67,17,188,Toulouse,Stage with mountain(s),1967,stage with mountain(s),33
+1967_17,18.07.67,18,250,Luchon,Stage with mountain(s),1967,stage with mountain(s),32
+1967_18,19.07.67,19,206,Pau,Plain stage,1967,plain stage,22
+1967_19,20.07.67,20,217,Bordeaux,Plain stage,1967,plain stage,35
+1967_20,21.07.67,21,222,Limoges,Stage with mountain(s),1967,stage with mountain(s),24
+1967_21,22.07.67,22,359,Clermont-Ferrand,Plain stage,1967,plain stage,25
+1967_22a,23.07.67,23,104,Fontainebleau,Plain stage,1967,plain stage,26
+1967_22b,23.07.67,23,47,Versailles,Individual time trial,1967,individual time trial,26
+1968_2,29.06.68,29,210,Arlon,Plain stage,1968,plain stage,23
+1968_3a,30.06.68,30,22,Forest,Team time trial,1968,team time trial,24
+1968_3b,30.06.68,30,112,Forest,Plain stage,1968,plain stage,24
+1968_4,01.07.68,1,238,Roubaix,Plain stage,1968,plain stage,24
+1968_5a,02.07.68,2,165,Rouen,Plain stage,1968,plain stage,24
+1968_5b,02.07.68,2,154,Bagnoles-de-l'Orne,Plain stage,1968,plain stage,24
+1968_6,03.07.68,3,188,Dinard,Plain stage,1968,plain stage,27
+1968_7,04.07.68,4,190,Lorient,Plain stage,1968,plain stage,27
+1968_8,05.07.68,5,223,Nantes,Plain stage,1968,plain stage,23
+1968_9,07.07.68,7,138,Royan,Plain stage,1968,plain stage,25
+1968_10,08.07.68,8,202,Bordeaux,Plain stage,1968,plain stage,25
+1968_11,09.07.68,9,184,Bayonne,Plain stage,1968,plain stage,23
+1968_12,10.07.68,10,226,Pau,Stage with mountain(s),1968,stage with mountain(s),21
+1968_13,11.07.68,11,208,Saint-Gaudens,Stage with mountain(s),1968,stage with mountain(s),24
+1968_14,12.07.68,12,232,La Seu d'Urgell,Stage with mountain(s),1968,stage with mountain(s),28
+1968_15,14.07.68,14,250,Font-Romeu-Odeillo-Via,Plain stage,1968,plain stage,27
+1968_16,15.07.68,15,199,Albi,Plain stage,1968,plain stage,27
+1968_17,16.07.68,16,236,Aurillac,Stage with mountain(s),1968,stage with mountain(s),27
+1968_18,17.07.68,17,235,Saint-Ätienne,Stage with mountain(s),1968,stage with mountain(s),27
+1968_19,18.07.68,18,200,Grenoble,Stage with mountain(s),1968,stage with mountain(s),28
+1968_20,19.07.68,19,242,Sallanches,Stage with mountain(s),1968,stage with mountain(s),26
+1968_21,20.07.68,20,242,Besanğon,Plain stage,1968,plain stage,22
+1968_22a,21.07.68,21,136,Auxerre,Plain stage,1968,plain stage,24
+1968_22b,21.07.68,21,55,Melun,Individual time trial,1968,individual time trial,24
+1969_1a,29.06.69,29,147,Roubaix,Plain stage,1969,plain stage,24
+1969_1b,29.06.69,29,16,Sint-Pieters-Woluwe,Team time trial,1969,team time trial,24
+1969_2,30.06.69,30,182,Sint-Pieters-Woluwe,Plain stage,1969,plain stage,26
+1969_3,01.07.69,1,213,Maastricht,Plain stage,1969,plain stage,22
+1969_4,02.07.69,2,214,Charleville-M_ziğres,Plain stage,1969,plain stage,35
+1969_5,03.07.69,3,194,Nancy,Stage with mountain(s),1969,stage with mountain(s),26
+1969_6,04.07.69,4,133,Mulhouse,Stage with mountain(s),1969,stage with mountain(s),24
+1969_7,05.07.69,5,241,Belfort,Stage with mountain(s),1969,stage with mountain(s),29
+1969_8a,06.07.69,6,9,Divonne-les-Bains,Individual time trial,1969,individual time trial,24
+1969_8b,06.07.69,6,137,Divonne-les-Bains,Stage with mountain(s),1969,stage with mountain(s),24
+1969_9,07.07.69,7,111,Thonon-les-Bains,Stage with mountain(s),1969,stage with mountain(s),28
+1969_10,08.07.69,8,221,Chamonix,Stage with mountain(s),1969,stage with mountain(s),25
+1969_11,09.07.69,9,198,Brianğon,Stage with mountain(s),1969,stage with mountain(s),24
+1969_12,10.07.69,10,161,Digne,Stage with mountain(s),1969,stage with mountain(s),26
+1969_13,11.07.69,11,196,Aubagne,Plain stage,1969,plain stage,27
+1969_14,12.07.69,12,234,La Grande-Motte,Plain stage,1969,plain stage,26
+1969_15,13.07.69,13,19,Revel,Individual time trial,1969,individual time trial,24
+1969_16,14.07.69,14,199,Castelnaudary,Stage with mountain(s),1969,stage with mountain(s),26
+1969_17,15.07.69,15,214,Luchon,Stage with mountain(s),1969,stage with mountain(s),24
+1969_18,16.07.69,16,201,Mourenx,Plain stage,1969,plain stage,29
+1969_19,17.07.69,17,193,Bordeaux,Plain stage,1969,plain stage,29
+1969_20,18.07.69,18,198,Brive,Stage with mountain(s),1969,stage with mountain(s),26
+1969_21,19.07.69,19,329,Clermont-Ferrand,Plain stage,1969,plain stage,25
+1969_22a,20.07.69,20,111,Montargis,Plain stage,1969,plain stage,26
+1969_22b,20.07.69,20,37,Cr_teil,Individual time trial,1969,individual time trial,26
+1970_1,27.06.70,27,224,Limoges,Plain stage,1970,plain stage,23
+1970_2,28.06.70,28,200,La Rochelle,Plain stage,1970,plain stage,28
+1970_3a,29.06.70,29,11,Angers,Team time trial,1970,team time trial,28
+1970_3b,29.06.70,29,140,Angers,Plain stage,1970,plain stage,28
+1970_4,30.06.70,30,229,Rennes,Plain stage,1970,plain stage,26
+1970_5a,01.07.70,1,94,Lisieux,Plain stage,1970,plain stage,26
+1970_5b,01.07.70,1,223,Rouen,Plain stage,1970,plain stage,26
+1970_6,02.07.70,2,136,Amiens,Plain stage,1970,plain stage,22
+1970_7a,03.07.70,3,120,Valenciennes,Plain stage,1970,plain stage,25
+1970_7b,03.07.70,3,7,Forest,Individual time trial,1970,individual time trial,25
+1970_8,04.07.70,4,232,Ciney,Plain stage,1970,plain stage,22
+1970_9,05.07.70,5,270,Saarlouis,Stage with mountain(s),1970,stage with mountain(s),29
+1970_10,06.07.70,6,241,Belfort,Stage with mountain(s),1970,stage with mountain(s),25
+1970_11a,07.07.70,7,9,Divonne-les-Bains,Individual time trial,1970,individual time trial,25
+1970_11b,07.07.70,7,140,Divonne-les-Bains,Stage with mountain(s),1970,stage with mountain(s),25
+1970_12,08.07.70,8,194,Thonon-les-Bains,Stage with mountain(s),1970,stage with mountain(s),25
+1970_13,09.07.70,9,194,Grenoble,Stage with mountain(s),1970,stage with mountain(s),26
+1970_14,10.07.70,10,170,Gap,Stage with mountain(s),1970,stage with mountain(s),25
+1970_15,11.07.70,11,140,Carpentras,Plain stage,1970,plain stage,23
+1970_16,12.07.70,12,160,Montpellier,Plain stage,1970,plain stage,28
+1970_17,13.07.70,13,190,Toulouse,Plain stage,1970,plain stage,25
+1970_18,14.07.70,14,136,Saint-Gaudens,Stage with mountain(s),1970,stage with mountain(s),22
+1970_19,15.07.70,15,186,Bagnğres-de-Bigorre,Stage with mountain(s),1970,stage with mountain(s),26
+1970_20a,16.07.70,16,224,Mourenx,Plain stage,1970,plain stage,31
+1970_20b,16.07.70,16,8,Bordeaux,Individual time trial,1970,individual time trial,31
+1970_21,17.07.70,17,192,Ruffec,Plain stage,1970,plain stage,25
+1970_22,18.07.70,18,238,Tours,Plain stage,1970,plain stage,24
+1971_1a,27.06.71,27,60,Mulhouse,Stage with mountain(s),1971,stage with mountain(s),24
+1971_1b,27.06.71,27,90,Basel,Plain stage,1971,plain stage,24
+1971_2,28.06.71,28,144,Mulhouse,Stage with mountain(s),1971,stage with mountain(s),26
+1971_3,29.06.71,29,166,Strasbourg,Stage with mountain(s),1971,stage with mountain(s),24
+1971_4,30.06.71,30,242,Nancy,Plain stage,1971,plain stage,30
+1971_5,01.07.71,1,208,Dinant,Stage with mountain(s),1971,stage with mountain(s),28
+1971_6a,02.07.71,2,128,Roubaix,Plain stage,1971,plain stage,24
+1971_6b,02.07.71,2,134,Amiens,Plain stage,1971,plain stage,24
+1971_7,04.07.71,4,258,Rungis,Plain stage,1971,plain stage,24
+1971_8,05.07.71,5,221,Nevers,Stage with mountain(s),1971,stage with mountain(s),26
+1971_9,06.07.71,6,153,Clermont-Ferrand,Stage with mountain(s),1971,stage with mountain(s),28
+1971_10,07.07.71,7,188,Saint-Ätienne,Stage with mountain(s),1971,stage with mountain(s),23
+1971_11,08.07.71,8,134,Grenoble,Stage with mountain(s),1971,stage with mountain(s),26
+1971_12,10.07.71,10,251,Orciğres,Plain stage,1971,plain stage,30
+1971_13,11.07.71,11,16,Albi,Individual time trial,1971,individual time trial,26
+1971_14,12.07.71,12,214,Revel,Stage with mountain(s),1971,stage with mountain(s),25
+1971_15,13.07.71,13,20,Luchon,Stage with mountain(s),1971,stage with mountain(s),25
+1971_16a,14.07.71,14,145,Luchon,Stage with mountain(s),1971,stage with mountain(s),24
+1971_16b,14.07.71,14,58,Gourette,Plain stage,1971,plain stage,24
+1971_17,15.07.71,15,188,Mont-de-Marsan,Plain stage,1971,plain stage,26
+1971_18,16.07.71,16,244,Bordeaux,Plain stage,1971,plain stage,25
+1971_19,17.07.71,17,185,Blois,Plain stage,1971,plain stage,23
+1971_20,18.07.71,18,54,Versailles,Individual time trial,1971,individual time trial,26
+1972_1,02.07.72,2,236,Angers,Plain stage,1972,plain stage,25
+1972_2,03.07.72,3,206,Saint-Brieuc,Plain stage,1972,plain stage,22
+1972_3a,04.07.72,4,161,Pornichet,Plain stage,1972,plain stage,28
+1972_3b,04.07.72,4,16,Merlin-Plage,Team time trial,1972,team time trial,28
+1972_4,05.07.72,5,236,Merlin-Plage,Plain stage,1972,plain stage,25
+1972_5a,06.07.72,6,134,Royan,Plain stage,1972,plain stage,29
+1972_5b,06.07.72,6,13,Bordeaux,Individual time trial,1972,individual time trial,29
+1972_6,07.07.72,7,205,Bordeaux,Plain stage,1972,plain stage,24
+1972_7,09.07.72,9,220,Bayonne,Stage with mountain(s),1972,stage with mountain(s),23
+1972_8,10.07.72,10,164,Pau,Stage with mountain(s),1972,stage with mountain(s),27
+1972_9,11.07.72,11,179,Luchon,Hilly stage,1972,hilly stage,30
+1972_10,12.07.72,12,210,Castres,Plain stage,1972,plain stage,23
+1972_11,13.07.72,13,207,Carnon-Plage,Stage with mountain(s),1972,stage with mountain(s),24
+1972_12,14.07.72,14,192,Carpentras,Stage with mountain(s),1972,stage with mountain(s),25
+1972_13,16.07.72,16,201,Orciğres,Stage with mountain(s),1972,stage with mountain(s),27
+1972_14a,17.07.72,17,51,Brianğon,Stage with mountain(s),1972,stage with mountain(s),27
+1972_14b,17.07.72,17,151,Valloire,Stage with mountain(s),1972,stage with mountain(s),27
+1972_15,18.07.72,18,28,Aix-les-Bains,Stage with mountain(s),1972,stage with mountain(s),25
+1972_16,19.07.72,19,198,Aix-les-Bains,Hilly stage,1972,hilly stage,23
+1972_17,20.07.72,20,213,Pontarlier,Hilly stage,1972,hilly stage,24
+1972_18,21.07.72,21,258,Vesoul,Plain stage,1972,plain stage,25
+1972_19,22.07.72,22,230,Auxerre,Plain stage,1972,plain stage,23
+1972_20a,23.07.72,23,42,Versailles,Individual time trial,1972,individual time trial,27
+1972_20b,23.07.72,23,89,Versailles,Plain stage,1972,plain stage,27
+1973_1a,01.07.73,1,84,Scheveningen,Plain stage,1973,plain stage,24
+1973_1b,01.07.73,1,138,Rotterdam,Plain stage,1973,plain stage,24
+1973_2a,02.07.73,2,12,Sint-Niklaas,Team time trial,1973,team time trial,29
+1973_2b,02.07.73,2,138,Sint-Niklaas,Plain stage,1973,plain stage,29
+1973_3,03.07.73,3,226,Roubaix,Plain stage,1973,plain stage,26
+1973_4,04.07.73,4,214,Reims,Plain stage,1973,plain stage,26
+1973_5,05.07.73,5,188,Nancy,Stage with mountain(s),1973,stage with mountain(s),30
+1973_6,06.07.73,6,244,Mulhouse,Stage with mountain(s),1973,stage with mountain(s),27
+1973_7a,08.07.73,8,86,Divonne-les-Bains,Stage with mountain(s),1973,stage with mountain(s),28
+1973_7b,08.07.73,8,150,Gaillard,Stage with mountain(s),1973,stage with mountain(s),28
+1973_8,09.07.73,9,238,Mo_tiers,Stage with mountain(s),1973,stage with mountain(s),28
+1973_9,10.07.73,10,234,Embrun,Stage with mountain(s),1973,stage with mountain(s),30
+1973_10,11.07.73,11,222,Nice,Stage with mountain(s),1973,stage with mountain(s),32
+1973_11,12.07.73,12,238,Montpellier,Plain stage,1973,plain stage,33
+1973_12a,13.07.73,13,28,Perpignan,Individual time trial,1973,individual time trial,28
+1973_12b,13.07.73,13,76,Thuir,Stage with mountain(s),1973,stage with mountain(s),28
+1973_13,15.07.73,15,235,Bourg-Madame,Stage with mountain(s),1973,stage with mountain(s),28
+1973_14,16.07.73,16,228,Luchon,Stage with mountain(s),1973,stage with mountain(s),24
+1973_15,17.07.73,17,137,Pau,Plain stage,1973,plain stage,27
+1973_16a,18.07.73,18,210,Fleurance,Plain stage,1973,plain stage,30
+1973_16b,18.07.73,18,12,Bordeaux,Individual time trial,1973,individual time trial,30
+1973_17,19.07.73,19,248,Sainte-Foy-la-Grande,Plain stage,1973,plain stage,24
+1973_18,20.07.73,20,216,Brive-la-Gaillarde,Stage with mountain(s),1973,stage with mountain(s),28
+1973_19,21.07.73,21,234,Bourges,Plain stage,1973,plain stage,33
+1973_20a,22.07.73,22,16,Versailles,Individual time trial,1973,individual time trial,28
+1973_20b,22.07.73,22,89,Versailles,Plain stage,1973,plain stage,28
+1974_1,28.06.74,28,144,Brest,Plain stage,1974,plain stage,30
+1974_2,29.06.74,29,164,Plymouth,Plain stage,1974,plain stage,21
+1974_3,30.06.74,30,190,Morlaix,Plain stage,1974,plain stage,30
+1974_4,01.07.74,1,184,Saint-Malo,Plain stage,1974,plain stage,30
+1974_5,02.07.74,2,165,Caen,Plain stage,1974,plain stage,27
+1974_6a,03.07.74,3,239,Dieppe,Plain stage,1974,plain stage,23
+1974_6b,03.07.74,3,9,Harelbeke,Team time trial,1974,team time trial,23
+1974_7,04.07.74,4,221,Mons,Plain stage,1974,plain stage,29
+1974_8a,05.07.74,5,136,Chälons-sur-Marne,Plain stage,1974,plain stage,27
+1974_8b,05.07.74,5,152,Chaumont,Plain stage,1974,plain stage,27
+1974_9,06.07.74,6,241,Besanğon,Stage with mountain(s),1974,stage with mountain(s),29
+1974_10,07.07.74,7,131,Gaillard,Stage with mountain(s),1974,stage with mountain(s),29
+1974_11,08.07.74,8,199,Aix-les-Bains,Stage with mountain(s),1974,stage with mountain(s),31
+1974_12,10.07.74,10,231,Savines-le-Lac,Stage with mountain(s),1974,stage with mountain(s),31
+1974_13,11.07.74,11,126,Avignon,Plain stage,1974,plain stage,34
+1974_14,12.07.74,12,249,Lodğve,Plain stage,1974,plain stage,33
+1974_15,14.07.74,14,225,Colomiers,Stage with mountain(s),1974,stage with mountain(s),29
+1974_16,15.07.74,15,209,La Seu d'Urgell,Stage with mountain(s),1974,stage with mountain(s),38
+1974_17,16.07.74,16,119,Saint-Lary-Soulan,Stage with mountain(s),1974,stage with mountain(s),28
+1974_18,17.07.74,17,141,Bagnğres-de-Bigorre,Stage with mountain(s),1974,stage with mountain(s),28
+1974_19a,18.07.74,18,196,Pau,Plain stage,1974,plain stage,28
+1974_19b,18.07.74,18,12,Bordeaux,Individual time trial,1974,individual time trial,28
+1974_20,19.07.74,19,120,Saint-Gilles-Croix-de-Vie,Plain stage,1974,plain stage,30
+1974_21a,20.07.74,20,113,Vouvray,Plain stage,1974,plain stage,29
+1974_21b,20.07.74,20,37,Orl_ans,Individual time trial,1974,individual time trial,29
+1974_22,21.07.74,21,146,Orl_ans,Plain stage,1974,plain stage,29
+1975_1a,27.06.75,27,94,Charleroi,Plain stage,1975,plain stage,24
+1975_1b,27.06.75,27,109,Molenbeek,Plain stage,1975,plain stage,24
+1975_2,28.06.75,28,121,Roubaix,Plain stage,1975,plain stage,28
+1975_3,29.06.75,29,170,Amiens,Plain stage,1975,plain stage,22
+1975_4,30.06.75,30,223,Versailles,Plain stage,1975,plain stage,26
+1975_5,02.07.75,2,222,Sabl_-sur-Sarthe,Plain stage,1975,plain stage,24
+1975_6,02.07.75,2,16,Merlin-Plage,Individual time trial,1975,individual time trial,30
+1975_7,03.07.75,3,236,Saint-Gilles-Croix-de-Vie,Plain stage,1975,plain stage,24
+1975_8,04.07.75,4,134,Angoulğme,Plain stage,1975,plain stage,35
+1975_9a,05.07.75,5,131,Langon,Plain stage,1975,plain stage,24
+1975_9b,05.07.75,5,37,Fleurance,Individual time trial,1975,individual time trial,24
+1975_10,07.07.75,7,206,Auch,Stage with mountain(s),1975,stage with mountain(s),32
+1975_11,08.07.75,8,160,Pau,Stage with mountain(s),1975,stage with mountain(s),28
+1975_12,09.07.75,9,242,Tarbes,Plain stage,1975,plain stage,24
+1975_13,10.07.75,10,260,Albi,Stage with mountain(s),1975,stage with mountain(s),24
+1975_14,11.07.75,11,174,Aurillac,Stage with mountain(s),1975,stage with mountain(s),28
+1975_15,13.07.75,13,217,Nice,Stage with mountain(s),1975,stage with mountain(s),27
+1975_16,14.07.75,14,107,Barcelonnette,Stage with mountain(s),1975,stage with mountain(s),27
+1975_17,15.07.75,15,225,Valloire,Stage with mountain(s),1975,stage with mountain(s),32
+1975_18,16.07.75,16,40,Morzine,Individual time trial,1975,individual time trial,28
+1975_19,17.07.75,17,229,Thonon-les-Bains,Stage with mountain(s),1975,stage with mountain(s),25
+1975_20,18.07.75,18,256,Pouilly-en-Auxois,Plain stage,1975,plain stage,30
+1975_21,19.07.75,19,220,Melun,Plain stage,1975,plain stage,25
+1975_22,20.07.75,20,164,Paris,Plain stage,1975,plain stage,32
+1976_1,25.06.76,25,173,Saint-Jean-de-Monts,Flat Stage,1976,flat stage,24
+1976_2,26.06.76,26,237,Angers,Flat Stage,1976,flat stage,24
+1976_3,27.06.76,27,37,Le Touquet-Paris-Plage,Individual time trial,1976,individual time trial,24
+1976_4,28.06.76,28,258,Le Touquet-Paris-Plage,Flat Stage,1976,flat stage,27
+1976_5a,29.06.76,29,4,Leuven,Team time trial,1976,team time trial,24
+1976_5b,29.06.76,29,144,Leuven,Half Stage,1976,half stage,24
+1976_6,30.06.76,30,209,Bastogne,Flat Stage,1976,flat stage,25
+1976_7,01.07.76,1,206,Nancy,Flat Stage,1976,flat stage,24
+1976_8,02.07.76,2,220,Valentigney,Flat Stage,1976,flat stage,27
+1976_9,04.07.76,4,258,Divonne-les-Bains,Mountain Stage,1976,mountain stage,29
+1976_10,05.07.76,5,166,Le Bourg-d'Oisans,Mountain Stage,1976,mountain stage,29
+1976_11,06.07.76,6,224,Montgenğvre,Mountain Stage,1976,mountain stage,26
+1976_12,08.07.76,8,205,Le Barcarğs,Mountain Stage,1976,mountain stage,33
+1976_13,09.07.76,9,188,Font-Romeu-Odeillo-Via,Mountain Stage,1976,mountain stage,27
+1976_14,10.07.76,10,139,Saint-Gaudens,Mountain Stage,1976,mountain stage,29
+1976_15,11.07.76,11,195,Saint-Lary-Soulan,Mountain Stage,1976,mountain stage,31
+1976_16,12.07.76,12,152,Pau,Flat Stage,1976,flat stage,25
+1976_17,13.07.76,13,39,Fleurance,Individual time trial,1976,individual time trial,37
+1976_18a,14.07.76,14,86,Auch,Half Stage,1976,half stage,24
+1976_18b,14.07.76,14,123,Langon,Half Stage,1976,half stage,24
+1976_19,15.07.76,15,220,Sainte-Foy-la-Grande,Flat Stage,1976,flat stage,24
+1976_20,16.07.76,16,220,Tulle,Mountain Stage,1976,mountain stage,29
+1976_21,17.07.76,17,145,Montargis,Flat Stage,1976,flat stage,24
+1976_22a,18.07.76,18,6,Paris,Individual time trial,1976,individual time trial,24
+1976_22b,18.07.76,18,91,Paris,Half Stage,1976,half stage,24
+1977_1,01.07.77,1,237,Fleurance,Plain stage,1977,plain stage,26
+1977_2,02.07.77,2,253,Auch,Stage with mountain(s),1977,stage with mountain(s),22
+1977_3,03.07.77,3,248,Oloron-Sainte-Marie,Stage with mountain(s),1977,stage with mountain(s),26
+1977_4,04.07.77,4,256,Vitoria-Gasteiz,Stage with mountain(s),1977,stage with mountain(s),30
+1977_5a,05.07.77,5,139,Morcenx,Plain stage,1977,plain stage,28
+1977_5b,05.07.77,5,30,Bordeaux,Individual time trial,1977,individual time trial,28
+1977_6,07.07.77,7,225,Bordeaux,Plain stage,1977,plain stage,24
+1977_7a,08.07.77,8,140,Jaunay-Clan,Plain stage,1977,plain stage,33
+1977_7b,08.07.77,8,4,Angers,Team time trial,1977,team time trial,33
+1977_8,09.07.77,9,247,Angers,Plain stage,1977,plain stage,32
+1977_9,10.07.77,10,187,Lorient,Stage with mountain(s),1977,stage with mountain(s),28
+1977_10,11.07.77,11,174,Bagnoles-de-l'Orne,Plain stage,1977,plain stage,31
+1977_11,12.07.77,12,242,Rouen,Plain stage,1977,plain stage,31
+1977_12,13.07.77,13,193,Roubaix,Stage with mountain(s),1977,stage with mountain(s),33
+1977_13a,14.07.77,14,46,Freiburg,Plain stage,1977,plain stage,33
+1977_13b,14.07.77,14,160,Altkirch ,Plain stage,1977,plain stage,33
+1977_14,16.07.77,16,230,Besanğon,Stage with mountain(s),1977,stage with mountain(s),28
+1977_15a,17.07.77,17,105,Thonon-les-Bains,Stage with mountain(s),1977,stage with mountain(s),25
+1977_15b,17.07.77,17,14,Morzine,Individual time trial,1977,individual time trial,25
+1977_16,18.07.77,18,121,Morzine,Stage with mountain(s),1977,stage with mountain(s),22
+1977_17,19.07.77,19,185,Chamonix,Stage with mountain(s),1977,stage with mountain(s),28
+1977_18,20.07.77,20,199,Rossignol Voiron,Stage with mountain(s),1977,stage with mountain(s),34
+1977_19,21.07.77,21,172,Saint-Trivier-sur-Moignans,Plain stage,1977,plain stage,26
+1977_20,22.07.77,22,50,Dijon,Individual time trial,1977,individual time trial,29
+1977_21,23.07.77,23,142,Montereau-Fault-Yonne,Plain stage,1977,plain stage,26
+1977_22a,24.07.77,24,6,Paris,Individual time trial,1977,individual time trial,22
+1977_22b,24.07.77,24,91,Paris,Plain stage,1977,plain stage,22
+1978_1a,30.06.78,30,135,Leiden,Plain stage,1978,plain stage,25
+1978_1b,30.06.78,30,100,Sint Willebrord,Plain stage,1978,plain stage,25
+1978_2,01.07.78,1,199,Brussels,Plain stage,1978,plain stage,29
+1978_3,02.07.78,2,244,Saint-Amand-les-Eaux,Plain stage,1978,plain stage,29
+1978_4,03.07.78,3,153,Ävreux,Team time trial,1978,team time trial,29
+1978_5,04.07.78,4,244,Caen,Plain stage,1978,plain stage,26
+1978_6,05.07.78,5,162,Maz_-Montgeoffroy,Plain stage,1978,plain stage,22
+1978_7,06.07.78,6,242,Poitiers,Plain stage,1978,plain stage,26
+1978_8,07.07.78,7,59,Saint-Ämilion,Individual time trial,1978,individual time trial,23
+1978_9,08.07.78,8,233,Bordeaux,Plain stage,1978,plain stage,30
+1978_10,10.07.78,10,192,Biarritz,Hilly stage,1978,hilly stage,24
+1978_11,11.07.78,11,161,Pau,Stage with mountain(s),1978,stage with mountain(s),29
+1978_13,13.07.78,13,221,Figeac,Hilly stage,1978,hilly stage,26
+1978_14,14.07.78,14,52,Besse-en-Chandesse,Individual time trial,1978,individual time trial,31
+1978_15,15.07.78,15,196,Saint-Dier-d'Auvergne,Hilly stage,1978,hilly stage,23
+1978_16,16.07.78,16,241,St-Ätienne,Stage with mountain(s),1978,stage with mountain(s),29
+1978_17,18.07.78,18,225,Grenoble,Stage with mountain(s),1978,stage with mountain(s),25
+1978_18,19.07.78,19,137,Morzine,Plain stage,1978,plain stage,27
+1978_19,20.07.78,20,182,Lausanne,Plain stage,1978,plain stage,28
+1978_20,21.07.78,21,72,Metz,Individual time trial,1978,individual time trial,23
+1978_21,22.07.78,22,207,Epernay,Plain stage,1978,plain stage,25
+1978_22,23.07.78,23,162,Saint Germain en Laye,Plain stage,1978,plain stage,27
+1979_1,28.06.79,28,225,Fleurance,Stage with mountain(s),1979,stage with mountain(s),24
+1979_2,29.06.79,29,24,Luchon,Individual time trial,1979,individual time trial,24
+1979_3,30.06.79,30,180,Luchon,Stage with mountain(s),1979,stage with mountain(s),24
+1979_4,01.07.79,1,87,Captieux,Team time trial,1979,team time trial,24
+1979_5,02.07.79,2,145,Neuville-de-Poitou,Plain stage,1979,plain stage,26
+1979_6,03.07.79,3,239,Angers,Plain stage,1979,plain stage,26
+1979_7,04.07.79,4,158,Saint-Hilaire-du-HarcouÔt,Plain stage,1979,plain stage,23
+1979_8,05.07.79,5,90,Deauville,Team time trial,1979,team time trial,24
+1979_9,06.07.79,6,201,Amiens,Plain stage,1979,plain stage,28
+1979_10,07.07.79,7,124,Roubaix,Plain stage,1979,plain stage,24
+1979_11,08.07.79,8,33,Brussels,Individual time trial,1979,individual time trial,24
+1979_12,09.07.79,9,193,Rochefort,Plain stage,1979,plain stage,26
+1979_13,10.07.79,10,202,Metz,Hilly stage,1979,hilly stage,28
+1979_14,11.07.79,11,248,Belfort,Plain stage,1979,plain stage,29
+1979_15,12.07.79,12,54,Ävian-les-Bains,Individual time trial,1979,individual time trial,24
+1979_16,13.07.79,13,201,Morzine Avoriaz,Stage with mountain(s),1979,stage with mountain(s),32
+1979_17,15.07.79,15,167,Les Menuires,Stage with mountain(s),1979,stage with mountain(s),36
+1979_18,16.07.79,16,119,Alpe d'Huez,Stage with mountain(s),1979,stage with mountain(s),32
+1979_19,17.07.79,17,162,Alpe d'Huez,Plain stage,1979,plain stage,24
+1979_20,18.07.79,18,240,Saint-Priest,Plain stage,1979,plain stage,26
+1979_21,19.07.79,19,49,Dijon,Individual time trial,1979,individual time trial,24
+1979_22,20.07.79,20,189,Dijon,Plain stage,1979,plain stage,28
+1980_1a,27.06.80,27,133,Frankfurt,Plain stage,1980,plain stage,27
+1980_1b,27.06.80,27,46,Wiesbaden,Team time trial,1980,team time trial,27
+1980_2,28.06.80,28,276,Frankfurt,Plain stage,1980,plain stage,26
+1980_3,29.06.80,29,282,Metz,Plain stage,1980,plain stage,26
+1980_4,30.06.80,30,35,Spa,Individual time trial,1980,individual time trial,25
+1980_5,01.07.80,1,249,Liğge,Plain stage,1980,plain stage,25
+1980_6,02.07.80,2,216,Lille,Plain stage,1980,plain stage,24
+1980_7a,03.07.80,3,65,Compiğgne,Team time trial,1980,team time trial,26
+1980_7b,03.07.80,3,92,Beauvais,Plain stage,1980,plain stage,26
+1980_8,04.07.80,4,164,Flers,Plain stage,1980,plain stage,22
+1980_9,06.07.80,6,205,Saint-Malo,Plain stage,1980,plain stage,27
+1980_10,07.07.80,7,163,Rochefort,Plain stage,1980,plain stage,29
+1980_11,08.07.80,8,52,Damazan,Individual time trial,1980,individual time trial,33
+1980_12,09.07.80,9,194,Agen,Plain stage,1980,plain stage,29
+1980_13,10.07.80,10,200,Pau,Stage with mountain(s),1980,stage with mountain(s),31
+1980_14,11.07.80,11,189,L_zignan-Corbiğres,Plain stage,1980,plain stage,26
+1980_15,12.07.80,12,160,Montpellier,Plain stage,1980,plain stage,26
+1980_16,13.07.80,13,209,Trets,Stage with mountain(s),1980,stage with mountain(s),32
+1980_17,14.07.80,14,242,Serre Chevalier,Stage with mountain(s),1980,stage with mountain(s),31
+1980_18,16.07.80,16,199,Morzine,Stage with mountain(s),1980,stage with mountain(s),25
+1980_19,17.07.80,17,140,Voreppe,Hilly stage,1980,hilly stage,24
+1980_20,18.07.80,18,34,Saint-Ätienne,Individual time trial,1980,individual time trial,33
+1980_21,19.07.80,19,208,Auxerre,Plain stage,1980,plain stage,24
+1980_22,20.07.80,20,186,Fontenay-sous-Bois,Plain stage,1980,plain stage,25
+1981_1a,26.06.81,26,97,Nice,Hilly stage,1981,hilly stage,29
+1981_1b,26.06.81,26,40,Nice,Team time trial,1981,team time trial,29
+1981_2,27.06.81,27,254,Nice,Plain stage,1981,plain stage,24
+1981_3,28.06.81,28,232,Martigues,Plain stage,1981,plain stage,29
+1981_4,29.06.81,29,77,Narbonne,Team time trial,1981,team time trial,30
+1981_5,30.06.81,30,117,Saint-Gaudens,Stage with mountain(s),1981,stage with mountain(s),34
+1981_6,01.07.81,1,27,Nay,Individual time trial,1981,individual time trial,26
+1981_7,02.07.81,2,227,Pau,Plain stage,1981,plain stage,22
+1981_8,03.07.81,3,182,Rochefort,Plain stage,1981,plain stage,22
+1981_9,05.07.81,5,197,Nantes,Plain stage,1981,plain stage,26
+1981_10,06.07.81,6,264,Le Mans,Plain stage,1981,plain stage,22
+1981_11,07.07.81,7,246,Compiğgne,Plain stage,1981,plain stage,24
+1981_12a,08.07.81,8,107,Roubaix,Plain stage,1981,plain stage,29
+1981_12b,08.07.81,8,138,Brussels,Plain stage,1981,plain stage,29
+1981_13,09.07.81,9,157,Beringen,Plain stage,1981,plain stage,29
+1981_14,10.07.81,10,38,Mulhouse,Individual time trial,1981,individual time trial,26
+1981_15,11.07.81,11,231,Besanğon,Hilly stage,1981,hilly stage,25
+1981_16,12.07.81,12,200,Thonon-les-Bains,Stage with mountain(s),1981,stage with mountain(s),29
+1981_17,14.07.81,14,230,Morzine,Stage with mountain(s),1981,stage with mountain(s),23
+1981_18,15.07.81,15,134,Le Bourg-d'Oisans,Stage with mountain(s),1981,stage with mountain(s),26
+1981_19,16.07.81,16,118,Veurey,Plain stage,1981,plain stage,24
+1981_20,17.07.81,17,46,Saint-Priest,Individual time trial,1981,individual time trial,26
+1981_21,18.07.81,18,207,Auxerre,Plain stage,1981,plain stage,24
+1981_22,19.07.81,19,187,Fontenay-sous-Bois,Plain stage,1981,plain stage,29
+1982_1,03.07.82,3,207,Basel,Hilly stage,1982,hilly stage,28
+1982_2,04.07.82,4,250,Basel,Plain stage,1982,plain stage,24
+1982_3,05.07.82,5,134,Nancy,Plain stage,1982,plain stage,25
+1982_4,06.07.82,6,219,Beauraing,Plain stage,1982,plain stage,31
+1982_5,07.07.82,7,73,Orchies,Team time trial,1982,team time trial,24
+1982_6,08.07.82,8,233,Lille,Plain stage,1982,plain stage,29
+1982_7,10.07.82,10,235,Cancale,Plain stage,1982,plain stage,27
+1982_8,11.07.82,11,201,Concarneau,Plain stage,1982,plain stage,26
+1982_9a,12.07.82,12,69,Lorient,Team time trial,1982,team time trial,24
+1982_9b,12.07.82,12,138,Plumelec,Plain stage,1982,plain stage,24
+1982_10,13.07.82,13,147,Saintes,Plain stage,1982,plain stage,31
+1982_11,14.07.82,14,57,Valence d'Agen,Individual time trial,1982,individual time trial,31
+1982_12,15.07.82,15,249,Fleurance,Stage with mountain(s),1982,stage with mountain(s),26
+1982_13,16.07.82,16,122,Pau,Stage with mountain(s),1982,stage with mountain(s),24
+1982_14,18.07.82,18,33,Martigues,Individual time trial,1982,individual time trial,27
+1982_15,19.07.82,19,208,Manosque,Stage with mountain(s),1982,stage with mountain(s),25
+1982_16,20.07.82,20,123,Orciğres-Merlette,Stage with mountain(s),1982,stage with mountain(s),24
+1982_17,21.07.82,21,251,Le Bourg-d'Oisans,Stage with mountain(s),1982,stage with mountain(s),24
+1982_18,22.07.82,22,233,Morzine,Plain stage,1982,plain stage,28
+1982_19,23.07.82,23,48,Saint-Priest,Individual time trial,1982,individual time trial,27
+1982_20,24.07.82,24,161,Sens,Plain stage,1982,plain stage,25
+1982_21,25.07.82,25,187,Fontenay-sous-Bois,Plain stage,1982,plain stage,27
+1983_1,02.07.83,2,163,Nogent-sur-Marne,Plain stage,1983,plain stage,28
+1983_2,03.07.83,3,100,Soissons,Team time trial,1983,team time trial,27
+1983_3,04.07.83,4,152,Valenciennes,Hilly stage,1983,hilly stage,24
+1983_4,05.07.83,5,300,Roubaix,Plain stage,1983,plain stage,27
+1983_5,06.07.83,6,257,Le Havre,Plain stage,1983,plain stage,22
+1983_6,07.07.83,7,58,Chäteaubriant,Individual time trial,1983,individual time trial,25
+1983_7,08.07.83,8,216,Nantes,Plain stage,1983,plain stage,28
+1983_8,09.07.83,9,222,La Rochelle,Plain stage,1983,plain stage,25
+1983_9,10.07.83,10,207,Bordeaux,Plain stage,1983,plain stage,22
+1983_10,11.07.83,11,201,Pau,Stage with mountain(s),1983,stage with mountain(s),24
+1983_11,12.07.83,12,177,Bagnğres-de-Luchon,Plain stage,1983,plain stage,26
+1983_12,13.07.83,13,261,Fleurance,Plain stage,1983,plain stage,25
+1983_13,14.07.83,14,210,Roquefort-sur-Soulzon,Hilly stage,1983,hilly stage,29
+1983_14,15.07.83,15,149,Aurillac,Hilly stage,1983,hilly stage,23
+1983_15,16.07.83,16,16,Clermont-Ferrand,Individual time trial,1983,individual time trial,26
+1983_16,17.07.83,17,144,Issoire,Hilly stage,1983,hilly stage,29
+1983_17,18.07.83,18,223,La Tour-du-Pin,Stage with mountain(s),1983,stage with mountain(s),25
+1983_18,20.07.83,20,247,Le Bourg-d'Oisans,Stage with mountain(s),1983,stage with mountain(s),32
+1983_19,21.07.83,21,15,Morzine,Individual time trial,1983,individual time trial,36
+1983_20,22.07.83,22,291,Morzine,Plain stage,1983,plain stage,25
+1983_21,23.07.83,23,50,Dijon,Individual time trial,1983,individual time trial,22
+1983_22,24.07.83,24,195,Alfortville,Plain stage,1983,plain stage,27
+1984_1,30.06.84,30,149,Bondy,Plain stage,1984,plain stage,28
+1984_2,01.07.84,1,249,Bobigny,Plain stage,1984,plain stage,25
+1984_3,02.07.84,2,51,Louvroil,Team time trial,1984,team time trial,23
+1984_4,02.07.84,2,83,Valenciennes,Plain stage,1984,plain stage,32
+1984_5,03.07.84,3,207,B_thune,Plain stage,1984,plain stage,22
+1984_6,04.07.84,4,202,Cergy-Pontoise,Plain stage,1984,plain stage,28
+1984_7,05.07.84,5,67,Alenğon,Individual time trial,1984,individual time trial,23
+1984_8,06.07.84,6,192,Le Mans,Plain stage,1984,plain stage,22
+1984_9,07.07.84,7,338,Nantes,Plain stage,1984,plain stage,31
+1984_10,08.07.84,8,198,Langon,Plain stage,1984,plain stage,22
+1984_11,09.07.84,9,227,Pau,Stage with mountain(s),1984,stage with mountain(s),25
+1984_12,10.07.84,10,111,Saint-Girons,Plain stage,1984,plain stage,26
+1984_13,11.07.84,11,220,Blagnac,Plain stage,1984,plain stage,24
+1984_14,12.07.84,12,228,Rodez,Hilly stage,1984,hilly stage,28
+1984_15,13.07.84,13,241,Domaine du Rouret,Hilly stage,1984,hilly stage,25
+1984_16,15.07.84,15,22,Les Ächelles,Individual time trial,1984,individual time trial,23
+1984_17,16.07.84,16,151,Grenoble,Stage with mountain(s),1984,stage with mountain(s),23
+1984_18,17.07.84,17,185,Le Bourg-d'Oisans,Stage with mountain(s),1984,stage with mountain(s),23
+1984_19,18.07.84,18,186,La Plagne,Stage with mountain(s),1984,stage with mountain(s),27
+1984_20,19.07.84,19,141,Morzine,Stage with mountain(s),1984,stage with mountain(s),23
+1984_21,20.07.84,20,320,Crans-Montana,Hilly stage,1984,hilly stage,28
+1984_22,21.07.84,21,51,Villi_-Morgon,Individual time trial,1984,individual time trial,23
+1985_1,29.06.85,29,256,Vannes,Plain stage,1985,plain stage,26
+1985_2,30.06.85,30,242,Lorient,Plain stage,1985,plain stage,26
+1985_3,01.07.85,1,73,Vitre,Team time trial,1985,team time trial,23
+1985_4,02.07.85,2,239,Fougğres,Plain stage,1985,plain stage,24
+1985_5,03.07.85,3,224,Neufchätel-en-Bray,Plain stage with cobblestones,1985,plain stage with cobblestones,25
+1985_6,04.07.85,4,222,Roubaix,Plain stage,1985,plain stage,26
+1985_7,05.07.85,5,217,Reims,Plain stage,1985,plain stage,29
+1985_8,06.07.85,6,75,Sarrebourg,Individual time trial,1985,individual time trial,30
+1985_9,07.07.85,7,174,Strasbourg,Hilly stage,1985,hilly stage,27
+1985_10,08.07.85,8,204,Äpinal,Hilly stage,1985,hilly stage,25
+1985_11,09.07.85,9,195,Pontarlier,Stage with mountain(s),1985,stage with mountain(s),24
+1985_12,10.07.85,10,269,Morzine Avoriaz,Stage with mountain(s),1985,stage with mountain(s),25
+1985_13,11.07.85,11,32,Villard-de-Lans,Individual time trial,1985,individual time trial,23
+1985_14,13.07.85,13,179,Autrans,Hilly stage,1985,hilly stage,24
+1985_15,14.07.85,14,238,Saint-Ätienne,Plain stage,1985,plain stage,25
+1985_16,15.07.85,15,247,Aurillac,Plain stage,1985,plain stage,26
+1985_17,16.07.85,16,209,Toulouse,Stage with mountain(s),1985,stage with mountain(s),25
+1985_18a,17.07.85,17,53,Luz-Saint-Sauveur,Stage with mountain(s),1985,stage with mountain(s),25
+1985_18b,17.07.85,17,83,Laruns,Stage with mountain(s),1985,stage with mountain(s),25
+1985_19,18.07.85,18,203,Pau,Plain stage,1985,plain stage,23
+1985_20,19.07.85,19,225,Montpon-M_nest_rol,Plain stage,1985,plain stage,24
+1985_21,20.07.85,20,46,Lac de Vassiviğre,Individual time trial,1985,individual time trial,24
+1985_22,21.07.85,21,196,Orl_ans,Plain stage,1985,plain stage,26
+1986_1,05.07.86,5,85,Nanterre,Plain stage,1986,plain stage,31
+1986_2,05.07.86,5,56,Meudon,Team time trial,1986,team time trial,23
+1986_3,06.07.86,6,214,Levallois-Perret,Plain stage,1986,plain stage,26
+1986_4,07.07.86,7,243,Li_vin,Plain stage,1986,plain stage,24
+1986_5,08.07.86,8,124,Evreux,Plain stage,1986,plain stage,29
+1986_6,09.07.86,9,200,Villers-sur-Mer,Plain stage,1986,plain stage,26
+1986_7,10.07.86,10,201,Cherbourg,Plain stage,1986,plain stage,32
+1986_8,11.07.86,11,204,Saint-Hilaire-du-HarcouÔt,Plain stage,1986,plain stage,27
+1986_9,12.07.86,12,62,Nantes,Individual time trial,1986,individual time trial,31
+1986_10,13.07.86,13,183,Nantes,Plain stage,1986,plain stage,27
+1986_11,14.07.86,14,258,Futuroscope,Plain stage,1986,plain stage,25
+1986_12,15.07.86,15,218,Bayonne,Stage with mountain(s),1986,stage with mountain(s),26
+1986_13,16.07.86,16,186,Pau,Stage with mountain(s),1986,stage with mountain(s),25
+1986_14,17.07.86,17,154,Superbagnğres,Plain stage,1986,plain stage,23
+1986_15,18.07.86,18,226,Carcassonne,Plain stage,1986,plain stage,30
+1986_16,19.07.86,19,246,NÓmes,Plain stage,1986,plain stage,24
+1986_17,20.07.86,20,190,Gap,Stage with mountain(s),1986,stage with mountain(s),26
+1986_18,21.07.86,21,162,Brianğon,Stage with mountain(s),1986,stage with mountain(s),31
+1986_19,23.07.86,23,180,Villard-de-Lans,Plain stage,1986,plain stage,26
+1986_20,24.07.86,24,58,Saint-Ätienne,Individual time trial,1986,individual time trial,31
+1986_21,25.07.86,25,190,Saint-Ätienne,Plain stage,1986,plain stage,25
+1986_22,26.07.86,26,194,Clermont-Ferrand,Plain stage,1986,plain stage,26
+1987_1,02.07.87,2,105,West Berlin,Plain stage,1987,plain stage,25
+1987_2,02.07.87,2,41,West Berlin,Team time trial,1987,team time trial,25
+1987_3,04.07.87,4,219,Karlsruhe,Plain stage,1987,plain stage,26
+1987_4,05.07.87,5,79,Stuttgart,Plain stage,1987,plain stage,26
+1987_5,05.07.87,5,112,Pforzheim,Plain stage,1987,plain stage,27
+1987_6,06.07.87,6,169,Strasbourg,Plain stage,1987,plain stage,23
+1987_7,07.07.87,7,211,Äpinal,Plain stage,1987,plain stage,24
+1987_8,08.07.87,8,206,Troyes,Plain stage,1987,plain stage,24
+1987_9,09.07.87,9,260,Orl_ans,Plain stage,1987,plain stage,28
+1987_10,10.07.87,10,87,Saumur,Individual time trial,1987,individual time trial,27
+1987_11,11.07.87,11,206,Poitiers,Hilly stage,1987,hilly stage,24
+1987_12,12.07.87,12,228,Brive,Plain stage,1987,plain stage,28
+1987_13,13.07.87,13,219,Bayonne,Stage with mountain(s),1987,stage with mountain(s),23
+1987_14,14.07.87,14,166,Pau,Stage with mountain(s),1987,stage with mountain(s),30
+1987_15,15.07.87,15,164,Tarbes,Plain stage,1987,plain stage,24
+1987_16,16.07.87,16,216,Blagnac,Hilly stage,1987,hilly stage,30
+1987_17,17.07.87,17,239,Millau,Hilly stage,1987,hilly stage,24
+1987_18,19.07.87,19,37,Carpentras,Mountain time trial,1987,mountain time trial,25
+1987_19,20.07.87,20,185,Valr_as,Stage with mountain(s),1987,stage with mountain(s),27
+1987_20,21.07.87,21,201,Villard-de-Lans,Stage with mountain(s),1987,stage with mountain(s),27
+1987_21,22.07.87,22,185,Le Bourg-d'Oisans,Stage with mountain(s),1987,stage with mountain(s),26
+1987_22,23.07.87,23,186,La Plagne,Stage with mountain(s),1987,stage with mountain(s),27
+1988_1,04.07.88,4,92,Pontchäteau,Plain stage,1988,plain stage,29
+1988_2,04.07.88,4,48,La Haie-Fouassiğre,Team time trial,1988,team time trial,26
+1988_3,05.07.88,5,213,Nantes,Plain stage,1988,plain stage,25
+1988_4,06.07.88,6,158,Le Mans,Plain stage,1988,plain stage,27
+1988_5,07.07.88,7,148,Neufchätel-en-Bray,Plain stage,1988,plain stage,24
+1988_6,08.07.88,8,52,Li_vin,Individual time trial,1988,individual time trial,28
+1988_7,09.07.88,9,225,Wasquehal,Plain stage,1988,plain stage,23
+1988_8,10.07.88,10,219,Reims,Plain stage,1988,plain stage,25
+1988_9,11.07.88,11,161,Nancy,Hilly stage,1988,hilly stage,27
+1988_10,12.07.88,12,149,Belfort,Hilly stage,1988,hilly stage,25
+1988_11,13.07.88,13,232,Besanğon,Stage with mountain(s),1988,stage with mountain(s),28
+1988_12,14.07.88,14,227,Morzine,Stage with mountain(s),1988,stage with mountain(s),27
+1988_13,15.07.88,15,38,Grenoble,Mountain time trial,1988,mountain time trial,28
+1988_14,17.07.88,17,163,Blagnac,Stage with mountain(s),1988,stage with mountain(s),27
+1988_15,18.07.88,18,187,Saint-Girons,Stage with mountain(s),1988,stage with mountain(s),25
+1988_16,19.07.88,19,35,Luz Ardiden,Plain stage,1988,plain stage,29
+1988_17,19.07.88,19,198,Pau,Plain stage,1988,plain stage,25
+1988_18,20.07.88,20,94,Ruelle-sur-Touvre,Plain stage,1988,plain stage,24
+1988_19,21.07.88,21,188,Limoges,Hilly stage,1988,hilly stage,26
+1988_20,22.07.88,22,223,Clermont-Ferrand,Plain stage,1988,plain stage,25
+1988_21,23.07.88,23,46,Santenay,Individual time trial,1988,individual time trial,24
+1988_22,24.07.88,24,173,Nemours,Plain stage,1988,plain stage,25
+1989_1,02.07.89,2,136,Luxembourg City,Plain stage,1989,plain stage,28
+1989_2,02.07.89,2,46,Luxembourg City,Team time trial,1989,team time trial,28
+1989_3,03.07.89,3,241,Luxembourg City,Plain stage,1989,plain stage,25
+1989_4,04.07.89,4,255,Liğge,Flat cobblestone stage,1989,flat cobblestone stage,25
+1989_5,06.07.89,6,73,Dinard,Individual time trial,1989,individual time trial,28
+1989_6,07.07.89,7,259,Rennes,Plain stage,1989,plain stage,27
+1989_7,08.07.89,8,258,Poitiers,Plain stage,1989,plain stage,31
+1989_8,09.07.89,9,157,Labastide-d'Armagnac,Plain stage,1989,plain stage,27
+1989_9,10.07.89,10,147,Pau,Stage with mountain(s),1989,stage with mountain(s),24
+1989_10,11.07.89,11,136,Cauterets,Stage with mountain(s),1989,stage with mountain(s),30
+1989_11,12.07.89,12,158,Luchon,Plain stage,1989,plain stage,26
+1989_12,13.07.89,13,242,Toulouse,Plain stage,1989,plain stage,24
+1989_13,14.07.89,14,179,Montpellier,Plain stage,1989,plain stage,27
+1989_14,15.07.89,15,240,Marseille,Hilly stage,1989,hilly stage,25
+1989_15,16.07.89,16,39,Gap,Mountain time trial,1989,mountain time trial,28
+1989_16,18.07.89,18,175,Gap,Stage with mountain(s),1989,stage with mountain(s),25
+1989_17,19.07.89,19,165,Brianğon,Stage with mountain(s),1989,stage with mountain(s),26
+1989_18,20.07.89,20,92,Le Bourg-d'Oisans,Stage with mountain(s),1989,stage with mountain(s),28
+1989_19,21.07.89,21,125,Villard-de-Lans,Stage with mountain(s),1989,stage with mountain(s),28
+1989_20,22.07.89,22,130,Aix-les-Bains,Plain stage,1989,plain stage,23
+1989_21,23.07.89,23,24,Versailles,Individual time trial,1989,individual time trial,28
+1990_1,01.07.90,1,138,Futuroscope,Plain stage,1990,plain stage,25
+1990_2,01.07.90,1,44,Futuroscope,Team time trial,1990,team time trial,31
+1990_3,02.07.90,2,233,Poitiers,Plain stage,1990,plain stage,29
+1990_4,03.07.90,3,203,Nantes,Plain stage,1990,plain stage,24
+1990_5,04.07.90,4,301,Avranches,Plain stage,1990,plain stage,29
+1990_6,06.07.90,6,202,Sarrebourg,Plain stage,1990,plain stage,26
+1990_7,07.07.90,7,62,Vittel,Individual time trial,1990,individual time trial,26
+1990_8,08.07.90,8,182,Äpinal,Plain stage,1990,plain stage,30
+1990_9,09.07.90,9,196,Besanğon,Hilly stage,1990,hilly stage,29
+1990_10,10.07.90,10,118,Geneva,Stage with mountain(s),1990,stage with mountain(s),31
+1990_11,11.07.90,11,182,Saint-Gervais,Stage with mountain(s),1990,stage with mountain(s),26
+1990_12,12.07.90,12,34,Fontaine,Mountain time trial,1990,mountain time trial,26
+1990_13,14.07.90,14,149,Villard-de-Lans,Hilly stage,1990,hilly stage,30
+1990_14,15.07.90,15,205,Le Puy-en-Velay,Hilly stage,1990,hilly stage,33
+1990_15,16.07.90,16,170,Millau,Plain stage,1990,plain stage,27
+1990_16,17.07.90,17,215,Blagnac,Stage with mountain(s),1990,stage with mountain(s),26
+1990_17,18.07.90,18,150,Lourdes,Stage with mountain(s),1990,stage with mountain(s),24
+1990_18,19.07.90,19,202,Pau,Plain stage,1990,plain stage,26
+1990_19,20.07.90,20,182,Castillon-la-Bataille,Plain stage,1990,plain stage,30
+1990_20,21.07.90,21,46,Lac de Vassiviğre,Individual time trial,1990,individual time trial,26
+1990_21,22.07.90,22,182,Br_tigny-sur-Orge,Plain stage,1990,plain stage,24
+1991_1,07.07.91,7,114,Lyon,Plain stage,1991,plain stage,27
+1991_2,07.07.91,7,36,Bron,Team time trial,1991,team time trial,26
+1991_3,08.07.91,8,210,Villeurbanne,Plain stage,1991,plain stage,33
+1991_4,09.07.91,9,286,Dijon,Plain stage,1991,plain stage,27
+1991_5,10.07.91,10,150,Reims,Plain stage,1991,plain stage,27
+1991_6,11.07.91,11,259,Arras,Plain stage,1991,plain stage,28
+1991_7,12.07.91,12,167,Le Havre,Plain stage,1991,plain stage,28
+1991_8,13.07.91,13,73,Argentan,Individual time trial,1991,individual time trial,26
+1991_9,14.07.91,14,161,Alenğon,Plain stage,1991,plain stage,26
+1991_10,15.07.91,15,208,Rennes,Plain stage,1991,plain stage,33
+1991_11,16.07.91,16,246,Quimper,Plain stage,1991,plain stage,28
+1991_12,18.07.91,18,192,Pau,Stage with mountain(s),1991,stage with mountain(s),28
+1991_13,19.07.91,19,232,Jaca,Stage with mountain(s),1991,stage with mountain(s),28
+1991_14,20.07.91,20,172,St Gaudens,Plain stage,1991,plain stage,28
+1991_15,21.07.91,21,235,Albi,Hilly stage,1991,hilly stage,30
+1991_16,22.07.91,22,215,Alğs,Plain stage,1991,plain stage,26
+1991_17,23.07.91,23,125,Gap,Stage with mountain(s),1991,stage with mountain(s),27
+1991_18,24.07.91,24,255,Le Bourg-d'Oisans,Stage with mountain(s),1991,stage with mountain(s),32
+1991_19,25.07.91,25,177,Morzine,Hilly stage,1991,hilly stage,25
+1991_20,26.07.91,26,160,Aix-les-Bains,Hilly stage,1991,hilly stage,25
+1991_21,27.07.91,27,57,Lugny,Individual time trial,1991,individual time trial,27
+1991_22,28.07.91,28,178,Melun,Plain stage,1991,plain stage,25
+1992_1,05.07.92,5,194,San Sebastiàn,Hilly stage,1992,hilly stage,25
+1992_2,06.07.92,6,255,San Sebastiàn,Hilly stage,1992,hilly stage,30
+1992_3,07.07.92,7,210,Pau,Plain stage,1992,plain stage,27
+1992_4,08.07.92,8,64,Libourne,Team time trial,1992,team time trial,25
+1992_5,09.07.92,9,196,Nogent-sur-Oise,Plain stage,1992,plain stage,32
+1992_6,10.07.92,10,167,Roubaix,Plain stage,1992,plain stage,23
+1992_7,11.07.92,11,196,Brussels,Plain stage,1992,plain stage,25
+1992_8,12.07.92,12,206,Valkenburg,Plain stage,1992,plain stage,33
+1992_9,13.07.92,13,65,Luxembourg City,Individual time trial,1992,individual time trial,27
+1992_10,14.07.92,14,217,Luxembourg City,Plain stage,1992,plain stage,29
+1992_11,15.07.92,15,250,Strasbourg,Hilly stage,1992,hilly stage,31
+1992_12,16.07.92,16,268,Dole,Hilly stage,1992,hilly stage,26
+1992_13,18.07.92,18,254,St Gervais,Stage with mountain(s),1992,stage with mountain(s),29
+1992_14,19.07.92,19,186,Sestriere,Stage with mountain(s),1992,stage with mountain(s),30
+1992_15,20.07.92,20,198,Le Bourg-d'Oisans,Hilly stage,1992,hilly stage,32
+1992_16,21.07.92,21,212,Saint-Ätienne,Hilly stage,1992,hilly stage,32
+1992_17,22.07.92,22,189,La Bourboule,Plain stage,1992,plain stage,25
+1992_18,23.07.92,23,212,Montluğon,Plain stage,1992,plain stage,29
+1992_19,24.07.92,24,64,Tours,Individual time trial,1992,individual time trial,28
+1992_20,25.07.92,25,222,Blois,Plain stage,1992,plain stage,26
+1992_21,26.07.92,26,141,La D_fense,Plain stage,1992,plain stage,32
+1993_1,04.07.93,4,215,Luğon,Plain stage,1993,plain stage,26
+1993_2,05.07.93,5,228,Les Sables-d'Olonne,Plain stage,1993,plain stage,23
+1993_3,06.07.93,6,190,Vannes,Plain stage,1993,plain stage,29
+1993_4,07.07.93,7,81,Dinard,Team time trial,1993,team time trial,26
+1993_5,08.07.93,8,226,Avranches,Plain stage,1993,plain stage,29
+1993_6,09.07.93,9,158,Ävreux,Plain stage,1993,plain stage,28
+1993_7,10.07.93,10,199,P_ronne,Plain stage,1993,plain stage,29
+1993_8,11.07.93,11,184,Chälons-sur-Marne,Plain stage,1993,plain stage,21
+1993_9,12.07.93,12,59,Lac de Madine,Individual time trial,1993,individual time trial,28
+1993_10,14.07.93,14,203,Villard-de-Lans,Stage with mountain(s),1993,stage with mountain(s),32
+1993_11,15.07.93,15,179,Serre Chevalier,Stage with mountain(s),1993,stage with mountain(s),32
+1993_12,16.07.93,16,286,Isola,Plain stage,1993,plain stage,27
+1993_13,17.07.93,17,182,Marseille,Plain stage,1993,plain stage,33
+1993_14,18.07.93,18,223,Montpellier,Plain stage,1993,plain stage,26
+1993_15,19.07.93,19,232,Perpignan,Stage with mountain(s),1993,stage with mountain(s),25
+1993_16,21.07.93,21,230,Andorra,Stage with mountain(s),1993,stage with mountain(s),31
+1993_17,22.07.93,22,190,Tarbes,Stage with mountain(s),1993,stage with mountain(s),30
+1993_18,23.07.93,23,200,Orthez,Plain stage,1993,plain stage,29
+1993_19,24.07.93,24,48,Br_tigny-sur-Orge,Individual time trial,1993,individual time trial,32
+1993_20,25.07.93,25,196,Viry-Chätillon,Plain stage,1993,plain stage,29
+1994_1,03.07.94,3,234,Lille,Plain stage,1994,plain stage,30
+1994_2,04.07.94,4,204,Roubaix,Plain stage,1994,plain stage,31
+1994_3,05.07.94,5,66,Calais,Team time trial,1994,team time trial,28
+1994_4,06.07.94,6,204,Dover,Plain stage,1994,plain stage,25
+1994_5,07.07.94,7,187,Portsmouth,Plain stage,1994,plain stage,24
+1994_6,08.07.94,8,270,Cherbourg,Plain stage,1994,plain stage,25
+1994_7,09.07.94,9,260,Rennes,Plain stage,1994,plain stage,25
+1994_8,10.07.94,10,218,Poitiers,Plain stage,1994,plain stage,24
+1994_9,11.07.94,11,64,P_rigueux,Individual time trial,1994,individual time trial,29
+1994_10,12.07.94,12,160,Bergerac,Plain stage,1994,plain stage,27
+1994_11,13.07.94,13,264,Cahors,Stage with mountain(s),1994,stage with mountain(s),27
+1994_12,15.07.94,15,204,Lourdes,Stage with mountain(s),1994,stage with mountain(s),24
+1994_13,16.07.94,16,223,Bagnğres-de-Bigorre,Plain stage,1994,plain stage,30
+1994_14,17.07.94,17,202,Castres,Plain stage,1994,plain stage,29
+1994_15,18.07.94,18,231,Montpellier,Stage with mountain(s),1994,stage with mountain(s),30
+1994_16,19.07.94,19,224,Valr_as,Stage with mountain(s),1994,stage with mountain(s),29
+1994_17,20.07.94,20,149,Le Bourg-d'Oisans,Stage with mountain(s),1994,stage with mountain(s),28
+1994_18,21.07.94,21,174,Moutiers,Stage with mountain(s),1994,stage with mountain(s),33
+1994_19,22.07.94,22,48,Cluses,Mountain time trial,1994,mountain time trial,33
+1994_20,23.07.94,23,208,Morzine,Hilly stage,1994,hilly stage,30
+1994_21,24.07.94,24,175,Disneyland Paris,Plain stage,1994,plain stage,25
+1995_1,02.07.95,2,234,Dinan,Plain stage,1995,plain stage,27
+1995_2,03.07.95,3,236,Perros-Guirec,Plain stage,1995,plain stage,28
+1995_3,04.07.95,4,67,Mayenne,Team time trial,1995,team time trial,26
+1995_4,05.07.95,5,162,Alenğon,Plain stage,1995,plain stage,28
+1995_5,06.07.95,6,261,F_camp,Plain stage,1995,plain stage,23
+1995_6,07.07.95,7,202,Dunkirk,Plain stage,1995,plain stage,25
+1995_7,08.07.95,8,203,Charleroi,Hilly stage,1995,hilly stage,30
+1995_8,09.07.95,9,54,Huy,Individual time trial,1995,individual time trial,30
+1995_9,11.07.95,11,160,Le Grand-Bornand,Stage with mountain(s),1995,stage with mountain(s),27
+1995_10,12.07.95,12,162,La Plagne,Stage with mountain(s),1995,stage with mountain(s),25
+1995_11,13.07.95,13,199,Le Bourg-d'Oisans,Hilly stage,1995,hilly stage,28
+1995_12,14.07.95,14,222,Saint-Ätienne,Hilly stage,1995,hilly stage,26
+1995_13,15.07.95,15,245,Mende,Plain stage,1995,plain stage,27
+1995_14,16.07.95,16,164,Saint-Orens-de-Gameville,Stage with mountain(s),1995,stage with mountain(s),25
+1995_15,18.07.95,18,206,Saint-Girons,Stage with mountain(s),1995,stage with mountain(s),25
+1995_16,19.07.95,19,149,Tarbes,Stage with mountain(s),1995,stage with mountain(s),31
+1995_17,20.07.95,20,246,Pau,Plain stage,1995,plain stage,25
+1995_18,21.07.95,21,166,Montpon-M_nest_rol,Plain stage,1995,plain stage,23
+1995_19,22.07.95,22,46,Lac de Vassiviğre,Individual time trial,1995,individual time trial,31
+1995_20,23.07.95,23,155,Sainte-Geneviğve-des-Bois,Plain stage,1995,plain stage,31
+1996_1,30.06.96,30,209,'s-Hertogenbosch,Plain stage,1996,plain stage,27
+1996_2,01.07.96,1,248,'s-Hertogenbosch,Plain stage,1996,plain stage,29
+1996_3,02.07.96,2,195,Wasquehal,Plain stage,1996,plain stage,25
+1996_4,03.07.96,3,232,Soissons,Plain stage,1996,plain stage,23
+1996_5,04.07.96,4,242,Lac de Madine,Plain stage,1996,plain stage,24
+1996_6,05.07.96,5,207,Arc-et-Senans,Hilly stage,1996,hilly stage,24
+1996_7,06.07.96,6,200,Chamb_ry,Stage with mountain(s),1996,stage with mountain(s),29
+1996_8,07.07.96,7,30,Bourg-Saint-Maurice,Individual time trial,1996,individual time trial,26
+1996_9,08.07.96,8,46,Le Monğtier-les-Bains,Stage with mountain(s),1996,stage with mountain(s),32
+1996_10,09.07.96,9,208,Turin,Hilly stage,1996,hilly stage,26
+1996_11,11.07.96,11,202,Gap,Hilly stage,1996,hilly stage,27
+1996_12,12.07.96,12,144,Valence,Hilly stage,1996,hilly stage,32
+1996_13,13.07.96,13,177,Le Puy-en-Velay,Hilly stage,1996,hilly stage,31
+1996_14,14.07.96,14,186,Besse,Hilly stage,1996,hilly stage,32
+1996_15,15.07.96,15,176,Brive-la-Gaillarde,Plain stage,1996,plain stage,34
+1996_16,16.07.96,16,199,Agen,Stage with mountain(s),1996,stage with mountain(s),32
+1996_17,17.07.96,17,262,Argelğs-Gazost,Stage with mountain(s),1996,stage with mountain(s),27
+1996_18,18.07.96,18,154,Pamplona,Hilly stage,1996,hilly stage,28
+1996_19,19.07.96,19,226,Hendaye,Plain stage,1996,plain stage,27
+1996_20,20.07.96,20,64,Bordeaux,Individual time trial,1996,individual time trial,22
+1996_21,21.07.96,21,148,Palaiseau,Plain stage,1996,plain stage,28
+1997_1,06.07.97,6,192,Rouen,Flat stage,1997,flat stage,30
+1997_2,07.07.97,7,262,Saint-Valery-en-Caux,Flat stage,1997,flat stage,30
+1997_3,08.07.97,8,224,Vire,Flat stage,1997,flat stage,27
+1997_4,09.07.97,9,223,Plumelec,Flat stage,1997,flat stage,27
+1997_5,10.07.97,10,262,Chantonnay,Flat stage,1997,flat stage,26
+1997_6,11.07.97,11,218,Le Blanc,Flat stage,1997,flat stage,25
+1997_7,12.07.97,12,194,Marennes,Flat stage,1997,flat stage,27
+1997_8,13.07.97,13,162,Sauternes,Flat stage,1997,flat stage,27
+1997_9,14.07.97,14,182,Pau,Mountain stage,1997,mountain stage,29
+1997_10,15.07.97,15,252,Luchon,Mountain stage,1997,mountain stage,23
+1997_11,16.07.97,16,192,Andorra Arcalis,Hilly stage,1997,hilly stage,27
+1997_12,18.07.97,18,55,Saint-Ätienne,Individual time trial,1997,individual time trial,23
+1997_13,19.07.97,19,204,Saint-Ätienne,Mountain stage,1997,mountain stage,27
+1997_14,20.07.97,20,148,Le Bourg-d'Oisans,Mountain stage,1997,mountain stage,27
+1997_15,21.07.97,21,208,Courchevel,Mountain stage,1997,mountain stage,27
+1997_16,22.07.97,22,181,Morzine,Hilly stage,1997,hilly stage,28
+1997_17,23.07.97,23,218,Fribourg,Flat stage,1997,flat stage,33
+1997_18,24.07.97,24,176,Colmar,Hilly stage,1997,hilly stage,26
+1997_19,25.07.97,25,172,Montb_liard,Flat stage,1997,flat stage,25
+1997_20,26.07.97,26,63,Disneyland Paris,Individual time trial,1997,individual time trial,27
+1997_21,27.07.97,27,150,Disneyland Paris,Flat stage,1997,flat stage,27
+1998_1,12.07.98,12,180,Dublin,Plain stage,1998,plain stage,26
+1998_2,13.07.98,13,206,Enniscorthy,Plain stage,1998,plain stage,29
+1998_3,14.07.98,14,169,Roscoff,Plain stage,1998,plain stage,33
+1998_4,15.07.98,15,252,Plouay,Plain stage,1998,plain stage,26
+1998_5,16.07.98,16,228,Cholet,Plain stage,1998,plain stage,31
+1998_6,17.07.98,17,204,La Chätre,Plain stage,1998,plain stage,31
+1998_7,18.07.98,18,58,Meyrignac-l'Äglise,Individual time trial,1998,individual time trial,24
+1998_8,19.07.98,19,190,Brive-la-Gaillarde,Plain stage,1998,plain stage,31
+1998_9,20.07.98,20,210,Montauban,Plain stage,1998,plain stage,26
+1998_10,21.07.98,21,196,Pau,Stage with mountain(s),1998,stage with mountain(s),32
+1998_11,22.07.98,22,170,Luchon,Stage with mountain(s),1998,stage with mountain(s),28
+1998_12,24.07.98,24,222,Tarascon-sur-Ariğge,Plain stage,1998,plain stage,26
+1998_13,25.07.98,25,196,Frontignan la Peyrade,Plain stage,1998,plain stage,25
+1998_14,26.07.98,26,186,Valr_as,Hilly stage,1998,hilly stage,24
+1998_15,27.07.98,27,189,Grenoble,Stage with mountain(s),1998,stage with mountain(s),28
+1998_16,28.07.98,28,204,Vizille,Stage with mountain(s),1998,stage with mountain(s),24
+1998_18,30.07.98,30,218,Aix-les-Bains,Hilly stage,1998,hilly stage,26
+1998_19,31.07.98,31,242,La Chaux-de-Fonds,Plain stage,1998,plain stage,23
+1998_20,01.08.98,1,52,Montceau-les-Mines,Individual time trial,1998,individual time trial,24
+1998_21,02.08.98,2,148,Melun,Plain stage,1998,plain stage,26
+1999_1,04.07.99,4,208,Montaigu,Plain stage,1999,plain stage,29
+1999_2,05.07.99,5,176,Challans,Plain stage,1999,plain stage,27
+1999_3,06.07.99,6,194,Nantes,Plain stage,1999,plain stage,27
+1999_4,07.07.99,7,194,Laval,Plain stage,1999,plain stage,32
+1999_5,08.07.99,8,234,Bonneval,Plain stage,1999,plain stage,32
+1999_6,09.07.99,9,172,Amiens,Plain stage,1999,plain stage,32
+1999_7,10.07.99,10,227,Avesnes-sur-Helpe,Plain stage,1999,plain stage,32
+1999_8,11.07.99,11,56,Metz,Individual time trial,1999,individual time trial,27
+1999_9,13.07.99,13,214,Le Grand-Bornand,Stage with mountain(s),1999,stage with mountain(s),27
+1999_10,14.07.99,14,220,Sestriğres,Stage with mountain(s),1999,stage with mountain(s),29
+1999_11,15.07.99,15,198,Le Bourg-d'Oisans,Hilly stage,1999,hilly stage,34
+1999_12,16.07.99,16,202,Saint-Galmier,Hilly stage,1999,hilly stage,25
+1999_13,17.07.99,17,236,Saint-Flour,Hilly stage,1999,hilly stage,24
+1999_14,18.07.99,18,199,Castres,Plain stage,1999,plain stage,33
+1999_15,20.07.99,20,173,Saint-Gaudens,Stage with mountain(s),1999,stage with mountain(s),31
+1999_16,21.07.99,21,192,Lannemezan,Stage with mountain(s),1999,stage with mountain(s),25
+1999_17,22.07.99,22,200,Mourenx,Plain stage,1999,plain stage,27
+1999_18,23.07.99,23,188,Jonzac,Plain stage,1999,plain stage,27
+1999_19,24.07.99,24,57,Futuroscope,Individual time trial,1999,individual time trial,27
+1999_20,25.07.99,25,144,Arpajon,Plain stage,1999,plain stage,27
+2000_1,01.07.00,1,16,Futuroscope,Individual time trial,2000,individual time trial,23
+2000_2,02.07.00,2,194,Futuroscope,Plain stage,2000,plain stage,28
+2000_3,03.07.00,3,162,Loudun,Plain stage,2000,plain stage,28
+2000_4,04.07.00,4,70,Nantes,Team time trial,2000,team time trial,31
+2000_5,05.07.00,5,202,Vannes,Plain stage,2000,plain stage,32
+2000_6,06.07.00,6,198,Vitr_,Plain stage,2000,plain stage,28
+2000_7,07.07.00,7,206,Tours,Plain stage,2000,plain stage,30
+2000_8,08.07.00,8,204,Limoges,Plain stage,2000,plain stage,29
+2000_9,09.07.00,9,181,Agen,Plain stage,2000,plain stage,26
+2000_10,10.07.00,10,205,Dax,Stage with mountain(s),2000,stage with mountain(s),25
+2000_11,11.07.00,11,218,Bagnğres-de-Bigorre,Hilly stage,2000,hilly stage,29
+2000_12,13.07.00,13,149,Carpentras,Stage with mountain(s),2000,stage with mountain(s),30
+2000_13,14.07.00,14,186,Avignon,Plain stage,2000,plain stage,27
+2000_14,15.07.00,15,250,Draguignan,Stage with mountain(s),2000,stage with mountain(s),27
+2000_15,16.07.00,16,174,Brianğon,Stage with mountain(s),2000,stage with mountain(s),30
+2000_16,18.07.00,18,196,Courchevel,Stage with mountain(s),2000,stage with mountain(s),30
+2000_17,19.07.00,19,155,Ävian-les-Bains,Hilly stage,2000,hilly stage,29
+2000_18,20.07.00,20,246,Lausanne,Plain stage,2000,plain stage,25
+2000_19,21.07.00,21,58,Freiburg,Individual time trial,2000,individual time trial,28
+2000_20,22.07.00,22,254,Belfort,Plain stage,2000,plain stage,30
+2000_21,23.07.00,23,138,Paris,Plain stage,2000,plain stage,31
+2001_1,08.07.01,8,194,Saint-Omer,Plain stage,2001,plain stage,31
+2001_2,09.07.01,9,220,Calais,Plain stage,2001,plain stage,32
+2001_3,10.07.01,10,198,Antwerp,Plain stage,2001,plain stage,31
+2001_4,11.07.01,11,215,Huy,Plain stage,2001,plain stage,32
+2001_5,12.07.01,12,67,Verdun,Team time trial,2001,team time trial,27
+2001_6,13.07.01,13,212,Commercy,Plain stage,2001,plain stage,31
+2001_7,14.07.01,14,162,Strasbourg,Hilly stage,2001,hilly stage,32
+2001_8,15.07.01,15,222,Colmar,Plain stage,2001,plain stage,30
+2001_9,16.07.01,16,185,Pontarlier,Plain stage,2001,plain stage,26
+2001_10,17.07.01,17,209,Aix-les-Bains,Stage with mountain(s),2001,stage with mountain(s),29
+2001_11,18.07.01,18,32,Grenoble,Individual time trial,2001,individual time trial,29
+2001_12,20.07.01,20,166,Perpignan,Stage with mountain(s),2001,stage with mountain(s),28
+2001_13,21.07.01,21,194,Foix,Stage with mountain(s),2001,stage with mountain(s),29
+2001_14,22.07.01,22,142,Tarbes,Stage with mountain(s),2001,stage with mountain(s),32
+2001_15,24.07.01,24,232,Pau,Plain stage,2001,plain stage,27
+2001_16,25.07.01,25,230,Castelsarrasin,Plain stage,2001,plain stage,29
+2001_17,26.07.01,26,194,Brive-la-Gaillarde,Plain stage,2001,plain stage,31
+2001_18,27.07.01,27,61,Montluğon,Individual time trial,2001,individual time trial,29
+2001_19,28.07.01,28,150,Orl_ans,Plain stage,2001,plain stage,31
+2001_20,29.07.01,29,160,Corbeil-Essonnes,Plain stage,2001,plain stage,32
+2002_1,07.07.02,7,192,Luxembourg City,Plain stage,2002,plain stage,23
+2002_2,08.07.02,8,181,Luxembourg City,Plain stage,2002,plain stage,26
+2002_3,09.07.02,9,174,Metz,Plain stage,2002,plain stage,30
+2002_4,10.07.02,10,68,Äpernay,Team time trial,2002,team time trial,28
+2002_5,11.07.02,11,195,Soissons,Plain stage,2002,plain stage,32
+2002_6,12.07.02,12,200,Forges-les-Eaux,Plain stage,2002,plain stage,32
+2002_7,13.07.02,13,176,Bagnoles-de-l'Orne,Plain stage,2002,plain stage,26
+2002_8,14.07.02,14,218,Saint-Martin-de-Landelles,Plain stage,2002,plain stage,26
+2002_9,15.07.02,15,52,Lanester,Individual time trial,2002,individual time trial,29
+2002_10,17.07.02,17,147,Bazas,Plain stage,2002,plain stage,28
+2002_11,18.07.02,18,158,Pau,Stage with mountain(s),2002,stage with mountain(s),30
+2002_12,19.07.02,19,200,Lannemezan,Stage with mountain(s),2002,stage with mountain(s),30
+2002_13,20.07.02,20,171,Lavelanet,Plain stage,2002,plain stage,25
+2002_14,21.07.02,21,221,Lodğve,Stage with mountain(s),2002,stage with mountain(s),32
+2002_15,23.07.02,23,226,Vaison-la-Romaine,Hilly stage,2002,hilly stage,29
+2002_16,24.07.02,24,180,Les Deux Alpes,Stage with mountain(s),2002,stage with mountain(s),30
+2002_17,25.07.02,25,142,Aime,Stage with mountain(s),2002,stage with mountain(s),28
+2002_18,26.07.02,26,176,Cluses,Hilly stage,2002,hilly stage,24
+2002_19,27.07.02,27,50,R_gni_-Durette,Individual time trial,2002,individual time trial,30
+2002_20,28.07.02,28,144,Melun,Plain stage,2002,plain stage,30
+2003_1,06.07.03,6,168,Saint-Denis,Plain stage,2003,plain stage,29
+2003_2,07.07.03,7,204,La Fert_-sous-Jouarre,Plain stage,2003,plain stage,24
+2003_3,08.07.03,8,168,Charleville-M_ziğres,Plain stage,2003,plain stage,29
+2003_4,09.07.03,9,69,Joinville,Team time trial,2003,team time trial,28
+2003_5,10.07.03,10,196,Troyes,Plain stage,2003,plain stage,29
+2003_6,11.07.03,11,230,Nevers,Plain stage,2003,plain stage,29
+2003_7,12.07.03,12,230,Lyon,Stage with mountain(s),2003,stage with mountain(s),33
+2003_8,13.07.03,13,219,Sallanches,Stage with mountain(s),2003,stage with mountain(s),25
+2003_9,14.07.03,14,184,Le Bourg-d'Oisans,Stage with mountain(s),2003,stage with mountain(s),29
+2003_10,15.07.03,15,220,Gap,Plain stage,2003,plain stage,30
+2003_11,17.07.03,17,154,Narbonne,Plain stage,2003,plain stage,25
+2003_12,18.07.03,18,47,Gaillac,Individual time trial,2003,individual time trial,29
+2003_13,19.07.03,19,198,Toulouse,Stage with mountain(s),2003,stage with mountain(s),28
+2003_14,20.07.03,20,192,Saint-Girons,Stage with mountain(s),2003,stage with mountain(s),31
+2003_15,21.07.03,21,160,Bagnğres-de-Bigorre,Stage with mountain(s),2003,stage with mountain(s),31
+2003_16,23.07.03,23,198,Pau,Stage with mountain(s),2003,stage with mountain(s),32
+2003_17,24.07.03,24,181,Dax,Plain stage,2003,plain stage,32
+2003_18,25.07.03,25,204,Bordeaux,Plain stage,2003,plain stage,27
+2003_19,26.07.03,26,49,Pornic,Individual time trial,2003,individual time trial,26
+2003_20,27.07.03,27,152,Ville-d'Avray,Plain stage,2003,plain stage,26
+2004_1,04.07.04,4,202,Liğge,Plain stage,2004,plain stage,34
+2004_2,05.07.04,5,197,Charleroi,Plain stage,2004,plain stage,32
+2004_3,06.07.04,6,210,Waterloo,Plain stage,2004,plain stage,27
+2004_4,07.07.04,7,64,Cambrai,Team time trial,2004,team time trial,32
+2004_5,08.07.04,8,200,Amiens,Plain stage,2004,plain stage,30
+2004_6,09.07.04,9,196,Bonneval,Plain stage,2004,plain stage,23
+2004_7,10.07.04,10,204,Chäteaubriant,Plain stage,2004,plain stage,22
+2004_8,11.07.04,11,168,Lamballe,Plain stage,2004,plain stage,26
+2004_9,13.07.04,13,160,Saint-L_onard-de-Noblat,Plain stage,2004,plain stage,32
+2004_10,14.07.04,14,237,Limoges,Hilly stage,2004,hilly stage,34
+2004_11,15.07.04,15,164,Saint-Flour,Hilly stage,2004,hilly stage,29
+2004_12,16.07.04,16,198,Castelsarrasin,Mountain stage,2004,mountain stage,26
+2004_13,17.07.04,17,206,Lannemezan,Mountain stage,2004,mountain stage,32
+2004_14,18.07.04,18,192,Carcassonne,Plain stage,2004,plain stage,29
+2004_15,20.07.04,20,180,Valr_as,Mountain stage,2004,mountain stage,32
+2004_16,21.07.04,21,16,Le Bourg-d'Oisans,Individual time trial,2004,individual time trial,32
+2004_17,22.07.04,22,204,Le Bourg-d'Oisans,Mountain stage,2004,mountain stage,32
+2004_18,23.07.04,23,166,Annemasse,Hilly stage,2004,hilly stage,26
+2004_19,24.07.04,24,55,Besanğon,Individual time trial,2004,individual time trial,32
+2004_20,25.07.04,25,163,Montereau-Fault-Yonne,Plain stage,2004,plain stage,23
+2005_1,02.07.05,2,19,Fromentine,Individual time trial,2005,individual time trial,26
+2005_2,03.07.05,3,182,Challans,Plain stage,2005,plain stage,24
+2005_3,04.07.05,4,212,La Chätaigneraie,Plain stage,2005,plain stage,24
+2005_4,05.07.05,5,68,Tours,Team time trial,2005,team time trial,33
+2005_5,06.07.05,6,183,Chambord,Plain stage,2005,plain stage,33
+2005_6,07.07.05,7,199,Troyes,Plain stage,2005,plain stage,25
+2005_7,08.07.05,8,228,Lun_ville,Plain stage,2005,plain stage,33
+2005_8,09.07.05,9,232,Pforzheim,Hilly stage,2005,hilly stage,24
+2005_9,10.07.05,10,171,G_rardmer,Hilly stage,2005,hilly stage,31
+2005_10,12.07.05,12,177,Grenoble,Mountain stage,2005,mountain stage,25
+2005_11,13.07.05,13,173,Courchevel,Mountain stage,2005,mountain stage,31
+2005_12,14.07.05,14,187,Brianğon,Hilly stage,2005,hilly stage,30
+2005_13,15.07.05,15,174,Miramas,Plain stage,2005,plain stage,33
+2005_14,16.07.05,16,220,Agde,Mountain stage,2005,mountain stage,34
+2005_15,17.07.05,17,206,L_zat-sur-Lğze,Mountain stage,2005,mountain stage,32
+2005_16,19.07.05,19,180,Mourenx,Mountain stage,2005,mountain stage,27
+2005_17,20.07.05,20,240,Pau,Plain stage,2005,plain stage,32
+2005_18,21.07.05,21,189,Albi,Hilly stage,2005,hilly stage,32
+2005_19,22.07.05,22,154,Issoire,Hilly stage,2005,hilly stage,35
+2005_20,23.07.05,23,56,Saint-Ätienne,Individual time trial,2005,individual time trial,33
+2005_21,24.07.05,24,144,Corbeil-Essonnes,Plain stage,2005,plain stage,31
+2006_1,02.07.06,2,184,Strasbourg,Flat stage,2006,flat stage,28
+2006_2,03.07.06,3,228,Obernai,Flat stage,2006,flat stage,34
+2006_3,04.07.06,4,216,Esch-sur-Alzette,Hilly stage,2006,hilly stage,27
+2006_4,05.07.06,5,207,Huy,Flat stage,2006,flat stage,34
+2006_5,06.07.06,6,225,Beauvais,Flat stage,2006,flat stage,30
+2006_6,07.07.06,7,189,Lisieux,Flat stage,2006,flat stage,34
+2006_7,08.07.06,8,52,Saint Gr_goire,Individual time trial,2006,individual time trial,36
+2006_8,09.07.06,9,181,Saint-M_en-le-Grand,Flat stage,2006,flat stage,27
+2006_9,11.07.06,11,170,Bordeaux,Flat stage,2006,flat stage,30
+2006_10,12.07.06,12,190,Cambo-les-Bains,Mountain stage,2006,mountain stage,28
+2006_11,13.07.06,13,206,Tarbes,Mountain stage,2006,mountain stage,28
+2006_12,14.07.06,14,212,Luchon,Hilly stage,2006,hilly stage,26
+2006_13,15.07.06,15,230,B_ziers,Flat stage,2006,flat stage,34
+2006_14,16.07.06,16,180,Mont_limar,Hilly stage,2006,hilly stage,27
+2006_15,18.07.06,18,187,Gap,Mountain stage,2006,mountain stage,26
+2006_16,19.07.06,19,182,Le Bourg-d'Oisans,Mountain stage,2006,mountain stage,32
+2006_17,20.07.06,20,200,Saint-Jean-de-Maurienne,Mountain stage,2006,mountain stage,30
+2006_17,20.07.06,20,200,Saint-Jean-de-Maurienne,Mountain stage,2006,mountain stage,31
+2006_18,21.07.06,21,197,Morzine,Flat stage,2006,flat stage,32
+2006_19,22.07.06,22,57,Le Creusot,Individual time trial,2006,individual time trial,36
+2006_20,23.07.06,23,154,Antony/Parc de Sceaux,Flat stage,2006,flat stage,28
+2007_1,08.07.07,8,203,London,Plain stage,2007,plain stage,35
+2007_2,09.07.07,9,168,Dunkirk,Plain stage,2007,plain stage,26
+2007_3,10.07.07,10,236,Waregem - Compiğgne,Plain stage,2007,plain stage,26
+2007_4,11.07.07,11,193,Villers-Cotterğts,Plain stage,2007,plain stage,29
+2007_5,12.07.07,12,182,Chablis,Intermediate stage,2007,intermediate stage,25
+2007_6,13.07.07,13,200,Semur-en-Auxois,Plain stage,2007,plain stage,26
+2007_7,14.07.07,14,198,Bourg-en-Bresse,Mountain stage,2007,mountain stage,24
+2007_8,15.07.07,15,165,Le Grand-Bornand,Mountain stage,2007,mountain stage,33
+2007_9,17.07.07,17,160,Val-d'Isğre,Mountain stage,2007,mountain stage,24
+2007_10,18.07.07,18,230,Tallard,Plain stage,2007,plain stage,36
+2007_11,19.07.07,19,182,Marseille,Plain stage,2007,plain stage,30
+2007_12,20.07.07,20,178,Montpellier,Intermediate stage,2007,intermediate stage,26
+2007_13,21.07.07,21,54,Albi,Individual time trial,2007,individual time trial,33
+2007_13,21.07.07,21,54,Albi,Individual time trial,2007,individual time trial,30
+2007_14,22.07.07,22,197,Mazamet,Mountain stage,2007,mountain stage,24
+2007_15,23.07.07,23,196,Foix,Mountain stage,2007,mountain stage,33
+2007_15,23.07.07,23,196,Foix,Mountain stage,2007,mountain stage,29
+2007_16,25.07.07,25,218,Orthez,Mountain stage,2007,mountain stage,33
+2007_17,26.07.07,26,188,Pau,Intermediate stage,2007,intermediate stage,26
+2007_18,27.07.07,27,211,Cahors,Plain stage,2007,plain stage,28
+2007_19,28.07.07,28,56,Cognac,Individual time trial,2007,individual time trial,33
+2007_20,29.07.07,29,146,Marcoussis,Plain stage,2007,plain stage,26
+2008_1,05.07.08,5,198,Brest,Flat stage,2008,flat stage,28
+2008_2,06.07.08,6,164,Auray,Flat stage,2008,flat stage,30
+2008_3,07.07.08,7,208,Saint-Malo,Flat stage,2008,flat stage,27
+2008_4,08.07.08,8,30,Cholet,Individual time trial,2008,individual time trial,26
+2008_5,09.07.08,9,232,Cholet,Flat stage,2008,flat stage,23
+2008_6,10.07.08,10,196,Aigurande,Transition stage,2008,transition stage,24
+2008_6,10.07.08,10,196,Aigurande,Transition stage,2008,transition stage,28
+2008_7,11.07.08,11,159,Brioude,Transition stage,2008,transition stage,24
+2008_8,12.07.08,12,172,Figeac,Flat stage,2008,flat stage,23
+2008_9,13.07.08,13,224,Toulouse,Mountain stage,2008,mountain stage,24
+2008_9,13.07.08,13,224,Toulouse,Mountain stage,2008,mountain stage,26
+2008_10,14.07.08,14,156,Pau,Mountain stage,2008,mountain stage,36
+2008_10,14.07.08,14,156,Pau,Mountain stage,2008,mountain stage,27
+2008_11,16.07.08,16,168,Lannemezan,Transition stage,2008,transition stage,33
+2008_12,17.07.08,17,168,Lavelanet,Flat stage,2008,flat stage,23
+2008_13,18.07.08,18,182,Narbonne,Flat stage,2008,flat stage,23
+2008_14,19.07.08,19,194,NÓmes,Flat stage,2008,flat stage,32
+2008_15,20.07.08,20,183,Embrun,Mountain stage,2008,mountain stage,28
+2008_16,22.07.08,22,157,Cuneo,Mountain stage,2008,mountain stage,33
+2008_17,23.07.08,23,210,Embrun,Mountain stage,2008,mountain stage,33
+2008_18,24.07.08,24,196,Bourg-d'Oisans,Transition stage,2008,transition stage,25
+2008_19,25.07.08,25,166,Roanne,Flat stage,2008,flat stage,29
+2008_20,26.07.08,26,53,C_rilly,Individual time trial,2008,individual time trial,27
+2008_21,27.07.08,27,143,Ätampes,Flat stage,2008,flat stage,27
+2009_1,04.07.09,4,16,Monaco,Individual time trial,2009,individual time trial,28
+2009_2,05.07.09,5,187,Monaco,Flat stage,2009,flat stage,24
+2009_3,06.07.09,6,196,Marseille,Flat stage,2009,flat stage,24
+2009_4,07.07.09,7,39,Montpellier,Team time trial,2009,team time trial,28
+2009_5,08.07.09,8,196,Cap d'Agde,Flat stage,2009,flat stage,30
+2009_6,09.07.09,9,182,Girona,Flat stage,2009,flat stage,31
+2009_7,10.07.09,10,224,Barcelona,Mountain stage,2009,mountain stage,23
+2009_8,11.07.09,11,176,Andorra la Vella,Mountain stage,2009,mountain stage,25
+2009_9,12.07.09,12,160,Saint-Gaudens,Mountain stage,2009,mountain stage,30
+2009_10,14.07.09,14,194,Limoges,Flat stage,2009,flat stage,24
+2009_11,15.07.09,15,192,Vatan,Flat stage,2009,flat stage,24
+2009_12,16.07.09,16,212,Tonnerre,Flat stage,2009,flat stage,34
+2009_13,17.07.09,17,200,Vittel,Medium mountain stage,2009,medium mountain stage,25
+2009_14,18.07.09,18,199,Colmar,Flat stage,2009,flat stage,34
+2009_15,19.07.09,19,208,Pontarlier,Mountain Stage,2009,mountain stage,26
+2009_16,21.07.09,21,159,Martigny,Mountain Stage,2009,mountain stage,29
+2009_16,21.07.09,21,159,Martigny,Mountain Stage,2009,mountain stage,30
+2009_17,22.07.09,22,170,Bourg-Saint-Maurice,Mountain Stage,2009,mountain stage,29
+2009_18,23.07.09,23,40,Annecy,Individual time trial,2009,individual time trial,26
+2009_19,24.07.09,24,178,Bourgoin-Jallieu,Flat stage,2009,flat stage,24
+2009_20,25.07.09,25,167,Mont_limar,Mountain stage,2009,mountain stage,33
+2009_21,26.07.09,26,164,Montereau-Fault-Yonne,Flat stage,2009,flat stage,24
+2010_1,04.07.10,4,224,Rotterdam,Flat stage,2010,flat stage,36
+2010_2,05.07.10,5,201,Brussels,Flat stage,2010,flat stage,31
+2010_3,06.07.10,6,213,Wanze,Flat cobblestone stage,2010,flat cobblestone stage,32
+2010_4,07.07.10,7,154,Cambrai,Flat stage,2010,flat stage,36
+2010_5,08.07.10,8,188,Äpernay,Flat stage,2010,flat stage,25
+2010_6,09.07.10,9,228,Montargis,Flat stage,2010,flat stage,25
+2010_7,10.07.10,10,166,Tournus,Medium mountain stage,2010,medium mountain stage,31
+2010_8,11.07.10,11,189,Station des Rousses,Mountain stage,2010,mountain stage,25
+2010_9,13.07.10,13,204,Morzine-Avoriaz,Mountain stage,2010,mountain stage,31
+2010_10,14.07.10,14,179,Chamb_ry,Medium mountain stage,2010,medium mountain stage,30
+2010_11,15.07.10,15,184,Sisteron,Flat stage,2010,flat stage,25
+2010_12,16.07.10,16,210,Bourg-de-P_age,Medium mountain stage,2010,medium mountain stage,31
+2010_13,17.07.10,17,196,Rodez,Flat stage,2010,flat stage,36
+2010_14,18.07.10,18,184,Revel,Mountain stage,2010,mountain stage,29
+2010_15,19.07.10,19,188,Pamiers,Mountain stage,2010,mountain stage,31
+2010_16,20.07.10,20,200,Bagnğres-de-Luchon,Mountain stage,2010,mountain stage,31
+2010_17,22.07.10,22,174,Pau,Mountain stage,2010,mountain stage,25
+2010_18,23.07.10,23,198,Salies-de-B_arn,Flat stage,2010,flat stage,25
+2010_19,24.07.10,24,52,Bordeaux,Individual time trial,2010,individual time trial,29
+2010_20,25.07.10,25,102,Longjumeau,Flat stage,2010,flat stage,25
+2011_1,02.07.11,2,192,Passage du Gois,Flat stage,2011,flat stage,28
+2011_2,03.07.11,3,23,Les Essarts,Team time trial,2011,team time trial,33
+2011_3,04.07.11,4,198,Olonne-sur-Mer,Flat stage,2011,flat stage,27
+2011_4,05.07.11,5,172,Lorient,Flat stage,2011,flat stage,34
+2011_5,06.07.11,6,164,Carhaix,Flat stage,2011,flat stage,26
+2011_6,07.07.11,7,226,Dinan,Flat stage,2011,flat stage,24
+2011_7,08.07.11,8,218,Le Mans,Flat stage,2011,flat stage,26
+2011_8,09.07.11,9,189,Aigurande,Medium mountain stage,2011,medium mountain stage,24
+2011_9,10.07.11,10,208,Issoire,Medium mountain stage,2011,medium mountain stage,27
+2011_10,12.07.11,12,158,Aurillac,Flat stage,2011,flat stage,28
+2011_11,13.07.11,13,168,Blaye-les-Mines,Flat stage,2011,flat stage,26
+2011_12,14.07.11,14,211,Cugnaux,High mountain stage,2011,high mountain stage,33
+2011_13,15.07.11,15,152,Pau,High mountain stage,2011,high mountain stage,33
+2011_14,16.07.11,16,168,Saint-Gaudens,High mountain stage,2011,high mountain stage,26
+2011_15,17.07.11,17,192,Limoux,Flat stage,2011,flat stage,26
+2011_16,19.07.11,19,162,Saint-Paul-Trois-Chäteaux,Medium mountain stage,2011,medium mountain stage,33
+2011_17,20.07.11,20,179,Gap,High mountain stage,2011,high mountain stage,24
+2011_18,21.07.11,21,200,Pinerolo,High mountain stage,2011,high mountain stage,26
+2011_19,22.07.11,22,110,Modane,High mountain stage,2011,high mountain stage,24
+2011_20,23.07.11,23,42,Grenoble,Individual time trial,2011,individual time trial,26
+2011_21,24.07.11,24,95,Cr_teil,Flat stage,2011,flat stage,26
+2012_1,01.07.12,1,198,Liğge,Flat stage,2012,flat stage,22
+2012_2,02.07.12,2,208,Vis_,Flat stage,2012,flat stage,27
+2012_3,03.07.12,3,197,Orchies,Medium mountain stage,2012,medium mountain stage,22
+2012_4,04.07.12,4,214,Abbeville,Flat stage,2012,flat stage,29
+2012_5,05.07.12,5,196,Rouen,Flat stage,2012,flat stage,29
+2012_6,06.07.12,6,208,Äpernay,Flat stage,2012,flat stage,22
+2012_7,07.07.12,7,199,Tomblaine,Medium mountain stage,2012,medium mountain stage,27
+2012_8,08.07.12,8,158,Belfort,Medium mountain stage,2012,medium mountain stage,22
+2012_9,09.07.12,9,42,Arc-et-Senans,Individual time trial,2012,individual time trial,32
+2012_10,11.07.12,11,194,Mäcon,High mountain stage,2012,high mountain stage,33
+2012_11,12.07.12,12,148,Albertville,High mountain stage,2012,high mountain stage,25
+2012_12,13.07.12,13,226,Saint-Jean-de-Maurienne,Medium mountain stage,2012,medium mountain stage,35
+2012_13,14.07.12,14,217,Saint-Paul-Trois-Chäteaux,Flat stage,2012,flat stage,29
+2012_14,15.07.12,15,191,Limoux,High mountain stage,2012,high mountain stage,28
+2012_15,16.07.12,16,158,Samatan,Flat stage,2012,flat stage,33
+2012_16,18.07.12,18,197,Pau,High mountain stage,2012,high mountain stage,33
+2012_17,19.07.12,19,144,Bagnğres-de-Luchon,High mountain stage,2012,high mountain stage,32
+2012_18,20.07.12,20,222,Blagnac,Flat stage,2012,flat stage,27
+2012_19,21.07.12,21,54,Bonneval,Individual time trial,2012,individual time trial,32
+2012_20,22.07.12,22,120,Rambouillet,Flat stage,2012,flat stage,27
+2013_1,29.06.13,29,213,Porto-Vecchio,Flat stage,2013,flat stage,25
+2013_2,30.06.13,30,156,Bastia,Medium mountain stage,2013,medium mountain stage,27
+2013_3,01.07.13,1,146,Ajaccio,Medium mountain stage,2013,medium mountain stage,33
+2013_4,02.07.13,2,25,Nice,Team time trial,2013,team time trial,33
+2013_5,03.07.13,3,228,Cagnes-sur-Mer,Flat stage,2013,flat stage,28
+2013_6,04.07.13,4,176,Aix-en-Provence,Flat stage,2013,flat stage,30
+2013_7,05.07.13,5,206,Montpellier,Flat stage,2013,flat stage,23
+2013_8,06.07.13,6,195,Castres,High mountain stage,2013,high mountain stage,28
+2013_9,07.07.13,7,168,Saint-Girons,High mountain stage,2013,high mountain stage,26
+2013_10,09.07.13,9,197,Saint-Gildas-des-Bois,Flat stage,2013,flat stage,25
+2013_11,10.07.13,10,33,Avranches,Individual time trial,2013,individual time trial,28
+2013_12,11.07.13,11,218,Fougğres,Flat stage,2013,flat stage,25
+2013_13,12.07.13,12,173,Tours,Flat stage,2013,flat stage,28
+2013_14,13.07.13,13,191,Saint-Pourğain-sur-Sioule,Medium mountain stage,2013,medium mountain stage,23
+2013_15,14.07.13,14,242,Givors,High mountain stage,2013,high mountain stage,28
+2013_16,16.07.13,16,168,Vaison-la-Romaine,High mountain stage,2013,high mountain stage,26
+2013_17,17.07.13,17,32,Embrun,Individual time trial,2013,individual time trial,28
+2013_18,18.07.13,18,172,Gap,High mountain stage,2013,high mountain stage,32
+2013_19,19.07.13,19,204,Le Bourg-d'Oisans,High mountain stage,2013,high mountain stage,26
+2013_20,20.07.13,20,125,Annecy,High mountain stage,2013,high mountain stage,23
+2013_21,21.07.13,21,134,Versailles,Flat stage,2013,flat stage,25
+2014_1,05.07.14,5,190,Leeds,Flat stage,2014,flat stage,26
+2014_2,06.07.14,6,201,York,Medium mountain stage,2014,medium mountain stage,29
+2014_3,07.07.14,7,155,Cambridge,Flat stage,2014,flat stage,26
+2014_4,08.07.14,8,164,Le Touquet-Paris-Plage,Flat stage,2014,flat stage,26
+2014_5,09.07.14,9,152,Ypres,Medium mountain stage,2014,medium mountain stage,28
+2014_6,10.07.14,10,194,Arras,Flat stage,2014,flat stage,31
+2014_7,11.07.14,11,234,Äpernay,Flat stage,2014,flat stage,24
+2014_8,12.07.14,12,161,Tomblaine,Medium mountain stage,2014,medium mountain stage,27
+2014_9,13.07.14,13,170,G_rardmer,Medium mountain stage,2014,medium mountain stage,29
+2014_10,14.07.14,14,162,Mulhouse,High mountain stage,2014,high mountain stage,29
+2014_11,16.07.14,16,188,Besanğon,Medium mountain stage,2014,medium mountain stage,26
+2014_12,17.07.14,17,186,Bourg-en-Bresse,Flat stage,2014,flat stage,27
+2014_13,18.07.14,18,198,Saint-Ätienne,High mountain stage,2014,high mountain stage,29
+2014_14,19.07.14,19,177,Grenoble,High mountain stage,2014,high mountain stage,24
+2014_15,20.07.14,20,222,Tallard,Flat stage,2014,flat stage,27
+2014_16,22.07.14,22,238,Carcassonne,High mountain stage,2014,high mountain stage,34
+2014_17,23.07.14,23,124,Saint-Gaudens,High mountain stage,2014,high mountain stage,24
+2014_18,24.07.14,24,146,Pau,High mountain stage,2014,high mountain stage,29
+2014_19,25.07.14,25,208,Maubourguet Pays du Val dêAdour,Flat stage,2014,flat stage,26
+2014_20,26.07.14,26,54,Bergerac,Individual time trial,2014,individual time trial,29
+2014_21,27.07.14,27,138,Ävry,Flat stage,2014,flat stage,26
+2015_1,04.07.15,4,14,Utrecht,Individual time trial,2015,individual time trial,25
+2015_2,05.07.15,5,166,Utrecht,Flat stage,2015,flat stage,32
+2015_3,06.07.15,6,160,Antwerp,Flat stage,2015,flat stage,36
+2015_4,07.07.15,7,224,Seraing,Medium mountain stage,2015,medium mountain stage,30
+2015_5,08.07.15,8,190,Arras,Flat stage,2015,flat stage,32
+2015_6,09.07.15,9,192,Abbeville,Flat stage,2015,flat stage,29
+2015_7,10.07.15,10,190,Livarot,Flat stage,2015,flat stage,30
+2015_8,11.07.15,11,182,Rennes,Flat stage,2015,flat stage,27
+2015_9,12.07.15,12,28,Vannes,Team time trial,2015,team time trial,30
+2015_10,14.07.15,14,167,Tarbes,High mountain stage,2015,high mountain stage,30
+2015_11,15.07.15,15,188,Pau,High mountain stage,2015,high mountain stage,25
+2015_12,16.07.15,16,195,Lannemezan,High mountain stage,2015,high mountain stage,36
+2015_13,17.07.15,17,198,Muret,Medium mountain stage,2015,medium mountain stage,30
+2015_14,18.07.15,18,178,Rodez,Medium mountain stage,2015,medium mountain stage,34
+2015_15,19.07.15,19,183,Mende,Medium mountain stage,2015,medium mountain stage,33
+2015_16,20.07.15,20,201,Bourg-de-P_age,Medium mountain stage,2015,medium mountain stage,35
+2015_17,22.07.15,22,161,Digne-les-Bains,High mountain stage,2015,high mountain stage,29
+2015_18,23.07.15,23,186,Gap,High mountain stage,2015,high mountain stage,24
+2015_19,24.07.15,24,138,Saint-Jean-de-Maurienne,High mountain stage,2015,high mountain stage,30
+2015_20,25.07.15,25,110,Modane,High mountain stage,2015,high mountain stage,25
+2015_21,26.07.15,26,110,Sğvres,Flat stage,2015,flat stage,33
+2016_1,02.07.16,2,188,Mont Saint-Michel,Flat stage,2016,flat stage,31
+2016_2,03.07.16,3,183,Saint-Lª,Flat stage,2016,flat stage,26
+2016_3,04.07.16,4,224,Granville,Flat stage,2016,flat stage,31
+2016_4,05.07.16,5,238,Saumur,Flat stage,2016,flat stage,28
+2016_5,06.07.16,6,216,Limoges,Medium mountain stage,2016,medium mountain stage,31
+2016_6,07.07.16,7,190,Arpajon-sur-Cğre,Flat stage,2016,flat stage,31
+2016_7,08.07.16,8,162,L'Isle-Jourdain,Medium mountain stage,2016,medium mountain stage,35
+2016_8,09.07.16,9,184,Pau,High mountain stage,2016,high mountain stage,31
+2016_9,10.07.16,10,184,Vielha Val d'Aran,High mountain stage,2016,high mountain stage,25
+2016_10,12.07.16,12,197,Escaldes-Engordany,Medium mountain stage,2016,medium mountain stage,25
+2016_11,13.07.16,13,162,Carcassonne,Flat stage,2016,flat stage,26
+2016_12,14.07.16,14,178,Montpellier,High mountain stage,2016,high mountain stage,29
+2016_13,15.07.16,15,38,Bourg-Saint-And_ol,Individual time trial,2016,individual time trial,25
+2016_14,16.07.16,16,208,Mont_limar,Flat stage,2016,flat stage,31
+2016_15,17.07.16,17,160,Bourg-en-Bresse,High mountain stage,2016,high mountain stage,27
+2016_16,18.07.16,18,209,Moirans-en-Montagne,Flat stage,2016,flat stage,26
+2016_17,20.07.16,20,184,Bern,High mountain stage,2016,high mountain stage,26
+2016_18,21.07.16,21,17,Sallanches,Mountain time trial,2016,mountain time trial,31
+2016_19,22.07.16,22,146,Albertville,High mountain stage,2016,high mountain stage,25
+2016_20,23.07.16,23,146,Megğve,High mountain stage,2016,high mountain stage,27
+2016_21,24.07.16,24,113,Chantilly,Flat stage,2016,flat stage,34
+2017_1,01.07.17,1,14,DÙsseldorf,Individual time trial,2017,individual time trial,31
+2017_2,02.07.17,2,204,DÙsseldorf,Flat stage,2017,flat stage,29
+2017_3,03.07.17,3,212,Verviers,Medium mountain stage,2017,medium mountain stage,27
+2017_4,04.07.17,4,208,Mondorf-les-Bains,Flat stage,2017,flat stage,25
+2017_5,05.07.17,5,160,Vittel,Medium mountain stage,2017,medium mountain stage,27
+2017_6,06.07.17,6,216,Vesoul,Flat stage,2017,flat stage,29
+2017_7,07.07.17,7,214,Troyes,Flat stage,2017,flat stage,29
+2017_8,08.07.17,8,188,Dole,Medium mountain stage,2017,medium mountain stage,24
+2017_9,09.07.17,9,182,Nantua,High mountain stage,2017,high mountain stage,30
+2017_10,11.07.17,11,178,P_rigueux,Flat stage,2017,flat stage,29
+2017_11,12.07.17,12,204,Eymet,Flat stage,2017,flat stage,29
+2017_12,13.07.17,13,214,Pau,High mountain stage,2017,high mountain stage,26
+2017_13,14.07.17,14,101,Saint-Girons,High mountain stage,2017,high mountain stage,25
+2017_14,15.07.17,15,182,Blagnac,Medium mountain stage,2017,medium mountain stage,26
+2017_15,16.07.17,16,190,Laissac-S_v_rac-l'Äglise,Medium mountain stage,2017,medium mountain stage,30
+2017_16,18.07.17,18,165,Le Puy-en-Velay,Medium mountain stage,2017,medium mountain stage,26
+2017_17,19.07.17,19,183,La Mure,High mountain stage,2017,high mountain stage,27
+2017_18,20.07.17,20,180,Brianğon,High mountain stage,2017,high mountain stage,25
+2017_19,21.07.17,21,222,Embrun,Flat stage,2017,flat stage,30
+2017_20,22.07.17,22,22,Marseille,Individual time trial,2017,individual time trial,32
+2017_21,23.07.17,23,103,Montgeron,Flat stage,2017,flat stage,24
